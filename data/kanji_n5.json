@@ -1,0 +1,920 @@
+[
+  {
+    "kanji": "一",
+    "onyomi": [
+      "いち",
+      "いつ"
+    ],
+    "kunyomi": [
+      "!ひと"
+    ],
+    "meaning": "Satu",
+    "level": "N5"
+  },
+  {
+    "kanji": "二",
+    "onyomi": [
+      "に"
+    ],
+    "kunyomi": [
+      "!ふた"
+    ],
+    "meaning": "Dua",
+    "level": "N5"
+  },
+  {
+    "kanji": "九",
+    "onyomi": [
+      "く",
+      "きゅう"
+    ],
+    "kunyomi": [
+      "!ここの"
+    ],
+    "meaning": "Sembilan",
+    "level": "N5"
+  },
+  {
+    "kanji": "七",
+    "onyomi": [
+      "しち"
+    ],
+    "kunyomi": [
+      "!なな",
+      "!なの"
+    ],
+    "meaning": "Tujuh",
+    "level": "N5"
+  },
+  {
+    "kanji": "人",
+    "onyomi": [
+      "にん",
+      "じん"
+    ],
+    "kunyomi": [
+      "!ひと",
+      "!と"
+    ],
+    "meaning": "Orang",
+    "level": "N5"
+  },
+  {
+    "kanji": "入",
+    "onyomi": [
+      "にゅう"
+    ],
+    "kunyomi": [
+      "!はい",
+      "!い"
+    ],
+    "meaning": "Memasuki",
+    "level": "N5"
+  },
+  {
+    "kanji": "八",
+    "onyomi": [
+      "はち"
+    ],
+    "kunyomi": [
+      "!や",
+      "!よう"
+    ],
+    "meaning": "Delapan",
+    "level": "N5"
+  },
+  {
+    "kanji": "十",
+    "onyomi": [
+      "じゅう"
+    ],
+    "kunyomi": [
+      "!とお"
+    ],
+    "meaning": "Sepuluh",
+    "level": "N5"
+  },
+  {
+    "kanji": "三",
+    "onyomi": [
+      "さん"
+    ],
+    "kunyomi": [
+      "!み"
+    ],
+    "meaning": "Tiga",
+    "level": "N5"
+  },
+  {
+    "kanji": "上",
+    "onyomi": [
+      "じょう"
+    ],
+    "kunyomi": [
+      "!うえ",
+      "!あ",
+      "!のぼ",
+      "!うわ",
+      "!かみ"
+    ],
+    "meaning": "Di atas, Atas, Atas",
+    "level": "N5"
+  },
+  {
+    "kanji": "下",
+    "onyomi": [
+      "か",
+      "げ"
+    ],
+    "kunyomi": [
+      "!した",
+      "!さ",
+      "!くだ",
+      "!お"
+    ],
+    "meaning": "Bawah, Bawah, Bawah, Bawah",
+    "level": "N5"
+  },
+  {
+    "kanji": "大",
+    "onyomi": [
+      "たい",
+      "だい"
+    ],
+    "kunyomi": [
+      "!おお"
+    ],
+    "meaning": "Besar, Besar",
+    "level": "N5"
+  },
+  {
+    "kanji": "女",
+    "onyomi": [
+      "じょ"
+    ],
+    "kunyomi": [
+      "!おんな",
+      "!め"
+    ],
+    "meaning": "Wanita",
+    "level": "N5"
+  },
+  {
+    "kanji": "山",
+    "onyomi": [
+      "さん"
+    ],
+    "kunyomi": [
+      "!やま"
+    ],
+    "meaning": "Gunung",
+    "level": "N5"
+  },
+  {
+    "kanji": "川",
+    "onyomi": [
+      "!せん"
+    ],
+    "kunyomi": [
+      "かわ"
+    ],
+    "meaning": "Sungai",
+    "level": "N5"
+  },
+  {
+    "kanji": "土",
+    "onyomi": [
+      "ど",
+      "^と"
+    ],
+    "kunyomi": [
+      "!つち"
+    ],
+    "meaning": "Kotoran, Tanah, Tanah, Tanah",
+    "level": "N5"
+  },
+  {
+    "kanji": "千",
+    "onyomi": [
+      "せん"
+    ],
+    "kunyomi": [
+      "!ち"
+    ],
+    "meaning": "Ribu",
+    "level": "N5"
+  },
+  {
+    "kanji": "子",
+    "onyomi": [
+      "し",
+      "す"
+    ],
+    "kunyomi": [
+      "!こ"
+    ],
+    "meaning": "Nak, Nak",
+    "level": "N5"
+  },
+  {
+    "kanji": "小",
+    "onyomi": [
+      "しょう"
+    ],
+    "kunyomi": [
+      "!ちい",
+      "!こ",
+      "!お"
+    ],
+    "meaning": "Kecil, Kecil",
+    "level": "N5"
+  },
+  {
+    "kanji": "中",
+    "onyomi": [
+      "ちゅう"
+    ],
+    "kunyomi": [
+      "!なか"
+    ],
+    "meaning": "Tengah, Dalam, Dalam, Tengah",
+    "level": "N5"
+  },
+  {
+    "kanji": "五",
+    "onyomi": [
+      "ご"
+    ],
+    "kunyomi": [
+      "!いつ"
+    ],
+    "meaning": "Lima",
+    "level": "N5"
+  },
+  {
+    "kanji": "六",
+    "onyomi": [
+      "ろく"
+    ],
+    "kunyomi": [
+      "!む"
+    ],
+    "meaning": "Enam",
+    "level": "N5"
+  },
+  {
+    "kanji": "円",
+    "onyomi": [
+      "えん"
+    ],
+    "kunyomi": [
+      "!まる"
+    ],
+    "meaning": "Yen, Bulat, Lingkaran",
+    "level": "N5"
+  },
+  {
+    "kanji": "天",
+    "onyomi": [
+      "てん"
+    ],
+    "kunyomi": [
+      "!あま"
+    ],
+    "meaning": "Surga",
+    "level": "N5"
+  },
+  {
+    "kanji": "日",
+    "onyomi": [
+      "にち",
+      "じつ"
+    ],
+    "kunyomi": [
+      "!ひ",
+      "!か",
+      "!び"
+    ],
+    "meaning": "Minggu",
+    "level": "N5"
+  },
+  {
+    "kanji": "月",
+    "onyomi": [
+      "げつ",
+      "がつ"
+    ],
+    "kunyomi": [
+      "!つき"
+    ],
+    "meaning": "Bulan, Bulan",
+    "level": "N5"
+  },
+  {
+    "kanji": "木",
+    "onyomi": [
+      "もく",
+      "ぼく"
+    ],
+    "kunyomi": [
+      "!き",
+      "!こ"
+    ],
+    "meaning": "Pohon, Kayu",
+    "level": "N5"
+  },
+  {
+    "kanji": "水",
+    "onyomi": [
+      "すい"
+    ],
+    "kunyomi": [
+      "!みず"
+    ],
+    "meaning": "Air",
+    "level": "N5"
+  },
+  {
+    "kanji": "火",
+    "onyomi": [
+      "か"
+    ],
+    "kunyomi": [
+      "!ひ",
+      "!ほ"
+    ],
+    "meaning": "Api",
+    "level": "N5"
+  },
+  {
+    "kanji": "出",
+    "onyomi": [
+      "しゅつ"
+    ],
+    "kunyomi": [
+      "!で",
+      "!だ"
+    ],
+    "meaning": "KELUAR",
+    "level": "N5"
+  },
+  {
+    "kanji": "右",
+    "onyomi": [
+      "^う",
+      "ゆう"
+    ],
+    "kunyomi": [
+      "!みぎ"
+    ],
+    "meaning": "Benar",
+    "level": "N5"
+  },
+  {
+    "kanji": "四",
+    "onyomi": [
+      "し"
+    ],
+    "kunyomi": [
+      "!よん",
+      "!よ"
+    ],
+    "meaning": "Empat",
+    "level": "N5"
+  },
+  {
+    "kanji": "左",
+    "onyomi": [
+      "さ"
+    ],
+    "kunyomi": [
+      "!ひだり"
+    ],
+    "meaning": "Kiri",
+    "level": "N5"
+  },
+  {
+    "kanji": "本",
+    "onyomi": [
+      "ほん"
+    ],
+    "kunyomi": [
+      "!もと"
+    ],
+    "meaning": "Buku, Asal, Nyata, Utama",
+    "level": "N5"
+  },
+  {
+    "kanji": "白",
+    "onyomi": [
+      "はく"
+    ],
+    "kunyomi": [
+      "!しろ",
+      "!しら"
+    ],
+    "meaning": "Putih",
+    "level": "N5"
+  },
+  {
+    "kanji": "万",
+    "onyomi": [
+      "まん",
+      "ばん"
+    ],
+    "kunyomi": [],
+    "meaning": "Sepuluh Ribu",
+    "level": "N5"
+  },
+  {
+    "kanji": "今",
+    "onyomi": [
+      "こん"
+    ],
+    "kunyomi": [
+      "!いま"
+    ],
+    "meaning": "Sekarang",
+    "level": "N5"
+  },
+  {
+    "kanji": "午",
+    "onyomi": [
+      "ご"
+    ],
+    "kunyomi": [],
+    "meaning": "Siang",
+    "level": "N5"
+  },
+  {
+    "kanji": "友",
+    "onyomi": [
+      "ゆう"
+    ],
+    "kunyomi": [
+      "!とも"
+    ],
+    "meaning": "Teman",
+    "level": "N5"
+  },
+  {
+    "kanji": "父",
+    "onyomi": [
+      "!ふ"
+    ],
+    "kunyomi": [
+      "ちち"
+    ],
+    "meaning": "Ayah, Ayah",
+    "level": "N5"
+  },
+  {
+    "kanji": "北",
+    "onyomi": [
+      "ほく"
+    ],
+    "kunyomi": [
+      "!きた"
+    ],
+    "meaning": "Utara",
+    "level": "N5"
+  },
+  {
+    "kanji": "半",
+    "onyomi": [
+      "はん"
+    ],
+    "kunyomi": [
+      "!なか"
+    ],
+    "meaning": "Setengah",
+    "level": "N5"
+  },
+  {
+    "kanji": "外",
+    "onyomi": [
+      "がい"
+    ],
+    "kunyomi": [
+      "!そと",
+      "!はず"
+    ],
+    "meaning": "Di luar",
+    "level": "N5"
+  },
+  {
+    "kanji": "母",
+    "onyomi": [
+      "!ぼ"
+    ],
+    "kunyomi": [
+      "はは"
+    ],
+    "meaning": "Ibu, Ibu, Ibu",
+    "level": "N5"
+  },
+  {
+    "kanji": "休",
+    "onyomi": [
+      "きゅう"
+    ],
+    "kunyomi": [
+      "!やす"
+    ],
+    "meaning": "Istirahat",
+    "level": "N5"
+  },
+  {
+    "kanji": "先",
+    "onyomi": [
+      "せん"
+    ],
+    "kunyomi": [
+      "!さき",
+      "!まず"
+    ],
+    "meaning": "Sebelumnya, Depan, Dulu, Mantan",
+    "level": "N5"
+  },
+  {
+    "kanji": "名",
+    "onyomi": [
+      "めい",
+      "みょう"
+    ],
+    "kunyomi": [
+      "!な"
+    ],
+    "meaning": "Nama, Terkenal",
+    "level": "N5"
+  },
+  {
+    "kanji": "年",
+    "onyomi": [
+      "ねん"
+    ],
+    "kunyomi": [
+      "!とし"
+    ],
+    "meaning": "Tahun",
+    "level": "N5"
+  },
+  {
+    "kanji": "気",
+    "onyomi": [
+      "き",
+      "け"
+    ],
+    "kunyomi": [
+      "!いき"
+    ],
+    "meaning": "Energi, Semangat",
+    "level": "N5"
+  },
+  {
+    "kanji": "百",
+    "onyomi": [
+      "ひゃく"
+    ],
+    "kunyomi": [
+      "!もも"
+    ],
+    "meaning": "Ratus",
+    "level": "N5"
+  },
+  {
+    "kanji": "男",
+    "onyomi": [
+      "だん"
+    ],
+    "kunyomi": [
+      "!おとこ"
+    ],
+    "meaning": "Pria",
+    "level": "N5"
+  },
+  {
+    "kanji": "見",
+    "onyomi": [
+      "!けん"
+    ],
+    "kunyomi": [
+      "み"
+    ],
+    "meaning": "Melihat",
+    "level": "N5"
+  },
+  {
+    "kanji": "車",
+    "onyomi": [
+      "しゃ"
+    ],
+    "kunyomi": [
+      "!くるま"
+    ],
+    "meaning": "Mobil",
+    "level": "N5"
+  },
+  {
+    "kanji": "毎",
+    "onyomi": [
+      "まい"
+    ],
+    "kunyomi": [
+      "!ごと"
+    ],
+    "meaning": "Setiap",
+    "level": "N5"
+  },
+  {
+    "kanji": "行",
+    "onyomi": [
+      "こう",
+      "ぎょう"
+    ],
+    "kunyomi": [
+      "!い",
+      "!おこな",
+      "!ゆ"
+    ],
+    "meaning": "Pergi",
+    "level": "N5"
+  },
+  {
+    "kanji": "西",
+    "onyomi": [
+      "せい",
+      "さい"
+    ],
+    "kunyomi": [
+      "!にし"
+    ],
+    "meaning": "Barat",
+    "level": "N5"
+  },
+  {
+    "kanji": "何",
+    "onyomi": [
+      "!か"
+    ],
+    "kunyomi": [
+      "なに",
+      "なん"
+    ],
+    "meaning": "Apa",
+    "level": "N5"
+  },
+  {
+    "kanji": "来",
+    "onyomi": [
+      "らい"
+    ],
+    "kunyomi": [
+      "!く"
+    ],
+    "meaning": "Ayo, Selanjutnya",
+    "level": "N5"
+  },
+  {
+    "kanji": "学",
+    "onyomi": [
+      "がく"
+    ],
+    "kunyomi": [
+      "!まな"
+    ],
+    "meaning": "Belajar, Belajar, Belajar",
+    "level": "N5"
+  },
+  {
+    "kanji": "金",
+    "onyomi": [
+      "きん"
+    ],
+    "kunyomi": [
+      "!かね"
+    ],
+    "meaning": "Emas",
+    "level": "N5"
+  },
+  {
+    "kanji": "雨",
+    "onyomi": [
+      "!う"
+    ],
+    "kunyomi": [
+      "あめ",
+      "あま"
+    ],
+    "meaning": "Hujan",
+    "level": "N5"
+  },
+  {
+    "kanji": "国",
+    "onyomi": [
+      "こく"
+    ],
+    "kunyomi": [
+      "!くに"
+    ],
+    "meaning": "Negara",
+    "level": "N5"
+  },
+  {
+    "kanji": "東",
+    "onyomi": [
+      "とう"
+    ],
+    "kunyomi": [
+      "!ひがし"
+    ],
+    "meaning": "Timur",
+    "level": "N5"
+  },
+  {
+    "kanji": "長",
+    "onyomi": [
+      "ちょう"
+    ],
+    "kunyomi": [
+      "!なが"
+    ],
+    "meaning": "Panjang, Pemimpin",
+    "level": "N5"
+  },
+  {
+    "kanji": "前",
+    "onyomi": [
+      "ぜん"
+    ],
+    "kunyomi": [
+      "!まえ"
+    ],
+    "meaning": "Depan, Sebelumnya",
+    "level": "N5"
+  },
+  {
+    "kanji": "南",
+    "onyomi": [
+      "なん"
+    ],
+    "kunyomi": [
+      "!みなみ"
+    ],
+    "meaning": "Selatan",
+    "level": "N5"
+  },
+  {
+    "kanji": "後",
+    "onyomi": [
+      "ご",
+      "こう"
+    ],
+    "kunyomi": [
+      "!うし",
+      "!あと",
+      "!のち"
+    ],
+    "meaning": "Di belakang, Setelah, Kembali, Belakang",
+    "level": "N5"
+  },
+  {
+    "kanji": "食",
+    "onyomi": [
+      "しょく"
+    ],
+    "kunyomi": [
+      "!た",
+      "!く"
+    ],
+    "meaning": "Makan, Makan",
+    "level": "N5"
+  },
+  {
+    "kanji": "校",
+    "onyomi": [
+      "こう"
+    ],
+    "kunyomi": [],
+    "meaning": "Sekolah",
+    "level": "N5"
+  },
+  {
+    "kanji": "時",
+    "onyomi": [
+      "じ"
+    ],
+    "kunyomi": [
+      "!とき"
+    ],
+    "meaning": "Waktu, Jam, Jam",
+    "level": "N5"
+  },
+  {
+    "kanji": "高",
+    "onyomi": [
+      "こう"
+    ],
+    "kunyomi": [
+      "!たか"
+    ],
+    "meaning": "Tinggi, Mahal, Tinggi",
+    "level": "N5"
+  },
+  {
+    "kanji": "間",
+    "onyomi": [
+      "かん",
+      "^けん"
+    ],
+    "kunyomi": [
+      "!あいだ",
+      "!ま"
+    ],
+    "meaning": "Interval, Interval Waktu, Interval Waktu",
+    "level": "N5"
+  },
+  {
+    "kanji": "話",
+    "onyomi": [
+      "わ"
+    ],
+    "kunyomi": [
+      "!はな",
+      "!はなし"
+    ],
+    "meaning": "Bicaralah, Bicaralah",
+    "level": "N5"
+  },
+  {
+    "kanji": "電",
+    "onyomi": [
+      "でん"
+    ],
+    "kunyomi": [],
+    "meaning": "Listrik",
+    "level": "N5"
+  },
+  {
+    "kanji": "聞",
+    "onyomi": [
+      "ぶん",
+      "もん"
+    ],
+    "kunyomi": [
+      "!き"
+    ],
+    "meaning": "Mendengar",
+    "level": "N5"
+  },
+  {
+    "kanji": "語",
+    "onyomi": [
+      "ご"
+    ],
+    "kunyomi": [
+      "!かた"
+    ],
+    "meaning": "Bahasa",
+    "level": "N5"
+  },
+  {
+    "kanji": "読",
+    "onyomi": [
+      "!とう",
+      "!どく"
+    ],
+    "kunyomi": [
+      "よ"
+    ],
+    "meaning": "Membaca",
+    "level": "N5"
+  },
+  {
+    "kanji": "生",
+    "onyomi": [
+      "せい",
+      "しょう"
+    ],
+    "kunyomi": [
+      "!い",
+      "!なま",
+      "!う",
+      "!は",
+      "!き"
+    ],
+    "meaning": "Kehidupan",
+    "level": "N5"
+  },
+  {
+    "kanji": "書",
+    "onyomi": [
+      "しょ"
+    ],
+    "kunyomi": [
+      "!か"
+    ],
+    "meaning": "Menulis, Menulis",
+    "level": "N5"
+  }
+]

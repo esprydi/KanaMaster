@@ -1,0 +1,3875 @@
+[
+  {
+    "kanji": "了",
+    "onyomi": [
+      "りょう"
+    ],
+    "kunyomi": [],
+    "meaning": "Finish, ^Complete, ^End",
+    "level": "N2"
+  },
+  {
+    "kanji": "丸",
+    "onyomi": [
+      "!がん"
+    ],
+    "kunyomi": [
+      "まる"
+    ],
+    "meaning": "Circle, ^Circular, ^Round",
+    "level": "N2"
+  },
+  {
+    "kanji": "玉",
+    "onyomi": [
+      "!ぎょく"
+    ],
+    "kunyomi": [
+      "たま"
+    ],
+    "meaning": "Ball",
+    "level": "N2"
+  },
+  {
+    "kanji": "久",
+    "onyomi": [
+      "きゅう",
+      "^く"
+    ],
+    "kunyomi": [
+      "!ひさ"
+    ],
+    "meaning": "Long Time",
+    "level": "N2"
+  },
+  {
+    "kanji": "戸",
+    "onyomi": [
+      "!こ"
+    ],
+    "kunyomi": [
+      "と"
+    ],
+    "meaning": "Door",
+    "level": "N2"
+  },
+  {
+    "kanji": "毛",
+    "onyomi": [
+      "もう"
+    ],
+    "kunyomi": [
+      "!け"
+    ],
+    "meaning": "Fur, ^Hair",
+    "level": "N2"
+  },
+  {
+    "kanji": "央",
+    "onyomi": [
+      "おう"
+    ],
+    "kunyomi": [],
+    "meaning": "Center, ^Centre",
+    "level": "N2"
+  },
+  {
+    "kanji": "氷",
+    "onyomi": [
+      "!ひょう"
+    ],
+    "kunyomi": [
+      "こおり"
+    ],
+    "meaning": "Ice",
+    "level": "N2"
+  },
+  {
+    "kanji": "皮",
+    "onyomi": [
+      "ひ"
+    ],
+    "kunyomi": [
+      "!かわ"
+    ],
+    "meaning": "Skin",
+    "level": "N2"
+  },
+  {
+    "kanji": "皿",
+    "onyomi": [],
+    "kunyomi": [
+      "さら"
+    ],
+    "meaning": "Plate, ^Dish",
+    "level": "N2"
+  },
+  {
+    "kanji": "竹",
+    "onyomi": [],
+    "kunyomi": [
+      "たけ"
+    ],
+    "meaning": "Bamboo",
+    "level": "N2"
+  },
+  {
+    "kanji": "糸",
+    "onyomi": [
+      "!し"
+    ],
+    "kunyomi": [
+      "いと"
+    ],
+    "meaning": "Thread",
+    "level": "N2"
+  },
+  {
+    "kanji": "虫",
+    "onyomi": [
+      "!ちゅう",
+      "!き"
+    ],
+    "kunyomi": [
+      "むし"
+    ],
+    "meaning": "Insect, ^Bug",
+    "level": "N2"
+  },
+  {
+    "kanji": "村",
+    "onyomi": [
+      "!そん"
+    ],
+    "kunyomi": [
+      "むら"
+    ],
+    "meaning": "Village",
+    "level": "N2"
+  },
+  {
+    "kanji": "貝",
+    "onyomi": [],
+    "kunyomi": [
+      "かい"
+    ],
+    "meaning": "Shellfish, ^Shell",
+    "level": "N2"
+  },
+  {
+    "kanji": "池",
+    "onyomi": [
+      "ち"
+    ],
+    "kunyomi": [
+      "!いけ"
+    ],
+    "meaning": "Pond",
+    "level": "N2"
+  },
+  {
+    "kanji": "羽",
+    "onyomi": [
+      "!う"
+    ],
+    "kunyomi": [
+      "はね",
+      "は",
+      "わ"
+    ],
+    "meaning": "Feather, ^Feathers, ^Wing, ^Wings",
+    "level": "N2"
+  },
+  {
+    "kanji": "角",
+    "onyomi": [
+      "かく"
+    ],
+    "kunyomi": [
+      "!かど"
+    ],
+    "meaning": "Angle, ^Corner",
+    "level": "N2"
+  },
+  {
+    "kanji": "谷",
+    "onyomi": [
+      "!こく"
+    ],
+    "kunyomi": [
+      "たに"
+    ],
+    "meaning": "Valley",
+    "level": "N2"
+  },
+  {
+    "kanji": "麦",
+    "onyomi": [
+      "!ばく"
+    ],
+    "kunyomi": [
+      "むぎ"
+    ],
+    "meaning": "Wheat",
+    "level": "N2"
+  },
+  {
+    "kanji": "林",
+    "onyomi": [
+      "!りん"
+    ],
+    "kunyomi": [
+      "はやし"
+    ],
+    "meaning": "Forest, ^Woods",
+    "level": "N2"
+  },
+  {
+    "kanji": "州",
+    "onyomi": [
+      "しゅう"
+    ],
+    "kunyomi": [],
+    "meaning": "State, ^Province, ^County",
+    "level": "N2"
+  },
+  {
+    "kanji": "血",
+    "onyomi": [
+      "けつ"
+    ],
+    "kunyomi": [
+      "!ち"
+    ],
+    "meaning": "Blood",
+    "level": "N2"
+  },
+  {
+    "kanji": "星",
+    "onyomi": [
+      "せい"
+    ],
+    "kunyomi": [
+      "!ほし"
+    ],
+    "meaning": "Star",
+    "level": "N2"
+  },
+  {
+    "kanji": "札",
+    "onyomi": [
+      "さつ"
+    ],
+    "kunyomi": [
+      "!ふだ"
+    ],
+    "meaning": "Bill, ^Tag, ^Label, ^Note",
+    "level": "N2"
+  },
+  {
+    "kanji": "辺",
+    "onyomi": [
+      "へん"
+    ],
+    "kunyomi": [
+      "!あた",
+      "!べ"
+    ],
+    "meaning": "Area",
+    "level": "N2"
+  },
+  {
+    "kanji": "弱",
+    "onyomi": [
+      "じゃく"
+    ],
+    "kunyomi": [
+      "!よわ"
+    ],
+    "meaning": "Weak",
+    "level": "N2"
+  },
+  {
+    "kanji": "黄",
+    "onyomi": [
+      "!おう"
+    ],
+    "kunyomi": [
+      "き"
+    ],
+    "meaning": "Yellow",
+    "level": "N2"
+  },
+  {
+    "kanji": "森",
+    "onyomi": [
+      "!しん"
+    ],
+    "kunyomi": [
+      "もり"
+    ],
+    "meaning": "Forest, ^Woods",
+    "level": "N2"
+  },
+  {
+    "kanji": "雲",
+    "onyomi": [
+      "!うん"
+    ],
+    "kunyomi": [
+      "くも"
+    ],
+    "meaning": "Cloud",
+    "level": "N2"
+  },
+  {
+    "kanji": "県",
+    "onyomi": [
+      "けん"
+    ],
+    "kunyomi": [],
+    "meaning": "Prefecture",
+    "level": "N2"
+  },
+  {
+    "kanji": "軽",
+    "onyomi": [
+      "!けい"
+    ],
+    "kunyomi": [
+      "かる",
+      "かろ"
+    ],
+    "meaning": "Lightweight, ^Light, ^Light Weight",
+    "level": "N2"
+  },
+  {
+    "kanji": "農",
+    "onyomi": [
+      "のう"
+    ],
+    "kunyomi": [],
+    "meaning": "Farming, ^Agriculture",
+    "level": "N2"
+  },
+  {
+    "kanji": "鉄",
+    "onyomi": [
+      "てつ"
+    ],
+    "kunyomi": [],
+    "meaning": "Iron",
+    "level": "N2"
+  },
+  {
+    "kanji": "算",
+    "onyomi": [
+      "さん"
+    ],
+    "kunyomi": [
+      "!そろ"
+    ],
+    "meaning": "Calculate, ^Calculation",
+    "level": "N2"
+  },
+  {
+    "kanji": "線",
+    "onyomi": [
+      "せん"
+    ],
+    "kunyomi": [],
+    "meaning": "Line",
+    "level": "N2"
+  },
+  {
+    "kanji": "仲",
+    "onyomi": [
+      "!ちゅう"
+    ],
+    "kunyomi": [
+      "なか"
+    ],
+    "meaning": "Relationship",
+    "level": "N2"
+  },
+  {
+    "kanji": "低",
+    "onyomi": [
+      "てい"
+    ],
+    "kunyomi": [
+      "!ひく"
+    ],
+    "meaning": "Low",
+    "level": "N2"
+  },
+  {
+    "kanji": "岸",
+    "onyomi": [
+      "がん"
+    ],
+    "kunyomi": [
+      "!きし"
+    ],
+    "meaning": "Coast, ^Shore",
+    "level": "N2"
+  },
+  {
+    "kanji": "波",
+    "onyomi": [
+      "は"
+    ],
+    "kunyomi": [
+      "!なみ"
+    ],
+    "meaning": "Wave",
+    "level": "N2"
+  },
+  {
+    "kanji": "拾",
+    "onyomi": [],
+    "kunyomi": [
+      "ひろ"
+    ],
+    "meaning": "Pick Up",
+    "level": "N2"
+  },
+  {
+    "kanji": "秒",
+    "onyomi": [
+      "びょう"
+    ],
+    "kunyomi": [],
+    "meaning": "Second",
+    "level": "N2"
+  },
+  {
+    "kanji": "競",
+    "onyomi": [
+      "きょう"
+    ],
+    "kunyomi": [
+      "!きそ"
+    ],
+    "meaning": "Compete",
+    "level": "N2"
+  },
+  {
+    "kanji": "令",
+    "onyomi": [
+      "れい"
+    ],
+    "kunyomi": [],
+    "meaning": "Orders",
+    "level": "N2"
+  },
+  {
+    "kanji": "根",
+    "onyomi": [
+      "こん"
+    ],
+    "kunyomi": [
+      "!ね"
+    ],
+    "meaning": "Root",
+    "level": "N2"
+  },
+  {
+    "kanji": "倍",
+    "onyomi": [
+      "ばい"
+    ],
+    "kunyomi": [],
+    "meaning": "Double, ^Times, ^Multiply",
+    "level": "N2"
+  },
+  {
+    "kanji": "島",
+    "onyomi": [
+      "!とう"
+    ],
+    "kunyomi": [
+      "しま"
+    ],
+    "meaning": "Island",
+    "level": "N2"
+  },
+  {
+    "kanji": "祭",
+    "onyomi": [
+      "さい"
+    ],
+    "kunyomi": [
+      "!まつり",
+      "!まつ"
+    ],
+    "meaning": "Festival",
+    "level": "N2"
+  },
+  {
+    "kanji": "章",
+    "onyomi": [
+      "しょう"
+    ],
+    "kunyomi": [],
+    "meaning": "Chapter",
+    "level": "N2"
+  },
+  {
+    "kanji": "童",
+    "onyomi": [
+      "どう"
+    ],
+    "kunyomi": [],
+    "meaning": "Juvenile",
+    "level": "N2"
+  },
+  {
+    "kanji": "階",
+    "onyomi": [
+      "かい"
+    ],
+    "kunyomi": [],
+    "meaning": "Floor, ^Story, ^Storey",
+    "level": "N2"
+  },
+  {
+    "kanji": "植",
+    "onyomi": [
+      "しょく"
+    ],
+    "kunyomi": [
+      "!う"
+    ],
+    "meaning": "Plant",
+    "level": "N2"
+  },
+  {
+    "kanji": "温",
+    "onyomi": [
+      "おん"
+    ],
+    "kunyomi": [
+      "!あたた"
+    ],
+    "meaning": "Warm",
+    "level": "N2"
+  },
+  {
+    "kanji": "湯",
+    "onyomi": [
+      "!とう"
+    ],
+    "kunyomi": [
+      "ゆ"
+    ],
+    "meaning": "Hot Water",
+    "level": "N2"
+  },
+  {
+    "kanji": "短",
+    "onyomi": [
+      "たん"
+    ],
+    "kunyomi": [
+      "!みじか"
+    ],
+    "meaning": "Short",
+    "level": "N2"
+  },
+  {
+    "kanji": "泉",
+    "onyomi": [
+      "せん"
+    ],
+    "kunyomi": [
+      "!いずみ"
+    ],
+    "meaning": "Spring, ^Fountain",
+    "level": "N2"
+  },
+  {
+    "kanji": "橋",
+    "onyomi": [
+      "!きょう"
+    ],
+    "kunyomi": [
+      "はし"
+    ],
+    "meaning": "Bridge",
+    "level": "N2"
+  },
+  {
+    "kanji": "緑",
+    "onyomi": [
+      "!りょく"
+    ],
+    "kunyomi": [
+      "みどり"
+    ],
+    "meaning": "Green",
+    "level": "N2"
+  },
+  {
+    "kanji": "練",
+    "onyomi": [
+      "れん"
+    ],
+    "kunyomi": [
+      "!ね"
+    ],
+    "meaning": "Practice",
+    "level": "N2"
+  },
+  {
+    "kanji": "億",
+    "onyomi": [
+      "おく"
+    ],
+    "kunyomi": [],
+    "meaning": "Hundred Million",
+    "level": "N2"
+  },
+  {
+    "kanji": "課",
+    "onyomi": [
+      "か"
+    ],
+    "kunyomi": [],
+    "meaning": "Section",
+    "level": "N2"
+  },
+  {
+    "kanji": "賞",
+    "onyomi": [
+      "しょう"
+    ],
+    "kunyomi": [],
+    "meaning": "Prize",
+    "level": "N2"
+  },
+  {
+    "kanji": "輪",
+    "onyomi": [
+      "りん"
+    ],
+    "kunyomi": [
+      "!わ"
+    ],
+    "meaning": "Wheel, ^Ring, ^Loop",
+    "level": "N2"
+  },
+  {
+    "kanji": "像",
+    "onyomi": [
+      "ぞう"
+    ],
+    "kunyomi": [],
+    "meaning": "Statue, ^Image",
+    "level": "N2"
+  },
+  {
+    "kanji": "卒",
+    "onyomi": [
+      "そつ"
+    ],
+    "kunyomi": [],
+    "meaning": "Graduate",
+    "level": "N2"
+  },
+  {
+    "kanji": "協",
+    "onyomi": [
+      "きょう"
+    ],
+    "kunyomi": [],
+    "meaning": "Cooperation",
+    "level": "N2"
+  },
+  {
+    "kanji": "周",
+    "onyomi": [
+      "しゅう"
+    ],
+    "kunyomi": [
+      "!まわ"
+    ],
+    "meaning": "Circumference",
+    "level": "N2"
+  },
+  {
+    "kanji": "囲",
+    "onyomi": [
+      "い"
+    ],
+    "kunyomi": [
+      "!かこ"
+    ],
+    "meaning": "Surround",
+    "level": "N2"
+  },
+  {
+    "kanji": "固",
+    "onyomi": [
+      "こ"
+    ],
+    "kunyomi": [
+      "!かた"
+    ],
+    "meaning": "Hard",
+    "level": "N2"
+  },
+  {
+    "kanji": "季",
+    "onyomi": [
+      "き"
+    ],
+    "kunyomi": [],
+    "meaning": "Seasons",
+    "level": "N2"
+  },
+  {
+    "kanji": "希",
+    "onyomi": [
+      "き"
+    ],
+    "kunyomi": [
+      "!まれ"
+    ],
+    "meaning": "Wish",
+    "level": "N2"
+  },
+  {
+    "kanji": "材",
+    "onyomi": [
+      "ざい"
+    ],
+    "kunyomi": [],
+    "meaning": "Lumber, ^Material, ^Timber",
+    "level": "N2"
+  },
+  {
+    "kanji": "芸",
+    "onyomi": [
+      "げい"
+    ],
+    "kunyomi": [],
+    "meaning": "Acting, ^Art",
+    "level": "N2"
+  },
+  {
+    "kanji": "技",
+    "onyomi": [
+      "ぎ"
+    ],
+    "kunyomi": [
+      "!わざ"
+    ],
+    "meaning": "Skill",
+    "level": "N2"
+  },
+  {
+    "kanji": "骨",
+    "onyomi": [
+      "こつ"
+    ],
+    "kunyomi": [
+      "!ほね"
+    ],
+    "meaning": "Bone",
+    "level": "N2"
+  },
+  {
+    "kanji": "寺",
+    "onyomi": [
+      "!じ"
+    ],
+    "kunyomi": [
+      "てら"
+    ],
+    "meaning": "Temple",
+    "level": "N2"
+  },
+  {
+    "kanji": "岩",
+    "onyomi": [
+      "!がん"
+    ],
+    "kunyomi": [
+      "いわ"
+    ],
+    "meaning": "Boulder",
+    "level": "N2"
+  },
+  {
+    "kanji": "区",
+    "onyomi": [
+      "く"
+    ],
+    "kunyomi": [],
+    "meaning": "District, ^Ward",
+    "level": "N2"
+  },
+  {
+    "kanji": "坂",
+    "onyomi": [
+      "!はん"
+    ],
+    "kunyomi": [
+      "さか"
+    ],
+    "meaning": "Slope",
+    "level": "N2"
+  },
+  {
+    "kanji": "勇",
+    "onyomi": [
+      "ゆう"
+    ],
+    "kunyomi": [
+      "!いさ"
+    ],
+    "meaning": "Courage, ^Bravery, ^Valor, ^Valour",
+    "level": "N2"
+  },
+  {
+    "kanji": "毒",
+    "onyomi": [
+      "どく"
+    ],
+    "kunyomi": [],
+    "meaning": "Poison",
+    "level": "N2"
+  },
+  {
+    "kanji": "浅",
+    "onyomi": [
+      "!せん"
+    ],
+    "kunyomi": [
+      "あさ"
+    ],
+    "meaning": "Shallow",
+    "level": "N2"
+  },
+  {
+    "kanji": "軍",
+    "onyomi": [
+      "ぐん"
+    ],
+    "kunyomi": [],
+    "meaning": "Army",
+    "level": "N2"
+  },
+  {
+    "kanji": "仏",
+    "onyomi": [
+      "ぶつ"
+    ],
+    "kunyomi": [
+      "!ほとけ"
+    ],
+    "meaning": "Buddha",
+    "level": "N2"
+  },
+  {
+    "kanji": "築",
+    "onyomi": [
+      "ちく"
+    ],
+    "kunyomi": [
+      "!きず"
+    ],
+    "meaning": "Construct, ^Build",
+    "level": "N2"
+  },
+  {
+    "kanji": "門",
+    "onyomi": [
+      "もん"
+    ],
+    "kunyomi": [],
+    "meaning": "Gates, ^Gate",
+    "level": "N2"
+  },
+  {
+    "kanji": "荷",
+    "onyomi": [
+      "!か"
+    ],
+    "kunyomi": [
+      "に"
+    ],
+    "meaning": "Luggage",
+    "level": "N2"
+  },
+  {
+    "kanji": "府",
+    "onyomi": [
+      "ふ"
+    ],
+    "kunyomi": [],
+    "meaning": "Government",
+    "level": "N2"
+  },
+  {
+    "kanji": "浴",
+    "onyomi": [
+      "よく"
+    ],
+    "kunyomi": [
+      "!あ"
+    ],
+    "meaning": "Bathe",
+    "level": "N2"
+  },
+  {
+    "kanji": "専",
+    "onyomi": [
+      "せん"
+    ],
+    "kunyomi": [
+      "!もっぱ"
+    ],
+    "meaning": "Specialty",
+    "level": "N2"
+  },
+  {
+    "kanji": "細",
+    "onyomi": [
+      "さい"
+    ],
+    "kunyomi": [
+      "!ほそ",
+      "!こま"
+    ],
+    "meaning": "Thin",
+    "level": "N2"
+  },
+  {
+    "kanji": "鼻",
+    "onyomi": [
+      "!び"
+    ],
+    "kunyomi": [
+      "はな"
+    ],
+    "meaning": "Nose",
+    "level": "N2"
+  },
+  {
+    "kanji": "兵",
+    "onyomi": [
+      "へい",
+      "ひょう"
+    ],
+    "kunyomi": [],
+    "meaning": "Soldier",
+    "level": "N2"
+  },
+  {
+    "kanji": "塩",
+    "onyomi": [
+      "!えん"
+    ],
+    "kunyomi": [
+      "しお"
+    ],
+    "meaning": "Salt",
+    "level": "N2"
+  },
+  {
+    "kanji": "栄",
+    "onyomi": [
+      "えい"
+    ],
+    "kunyomi": [
+      "!さか"
+    ],
+    "meaning": "Prosper, ^Flourish",
+    "level": "N2"
+  },
+  {
+    "kanji": "干",
+    "onyomi": [
+      "かん"
+    ],
+    "kunyomi": [
+      "!ほ",
+      "!ひ"
+    ],
+    "meaning": "Dry",
+    "level": "N2"
+  },
+  {
+    "kanji": "底",
+    "onyomi": [
+      "!てい"
+    ],
+    "kunyomi": [
+      "そこ"
+    ],
+    "meaning": "Bottom",
+    "level": "N2"
+  },
+  {
+    "kanji": "署",
+    "onyomi": [
+      "しょ"
+    ],
+    "kunyomi": [],
+    "meaning": "Government Office, ^Political Office, ^Office",
+    "level": "N2"
+  },
+  {
+    "kanji": "恋",
+    "onyomi": [
+      "れん"
+    ],
+    "kunyomi": [
+      "!こい"
+    ],
+    "meaning": "Romance",
+    "level": "N2"
+  },
+  {
+    "kanji": "訓",
+    "onyomi": [
+      "くん"
+    ],
+    "kunyomi": [
+      "!よ"
+    ],
+    "meaning": "Instruction",
+    "level": "N2"
+  },
+  {
+    "kanji": "祈",
+    "onyomi": [
+      "き"
+    ],
+    "kunyomi": [
+      "!いの"
+    ],
+    "meaning": "Pray",
+    "level": "N2"
+  },
+  {
+    "kanji": "焼",
+    "onyomi": [
+      "!しょう"
+    ],
+    "kunyomi": [
+      "や"
+    ],
+    "meaning": "Bake, ^Cook, ^Burn",
+    "level": "N2"
+  },
+  {
+    "kanji": "胸",
+    "onyomi": [
+      "!きょう"
+    ],
+    "kunyomi": [
+      "むね"
+    ],
+    "meaning": "Chest, ^Breast",
+    "level": "N2"
+  },
+  {
+    "kanji": "脳",
+    "onyomi": [
+      "のう"
+    ],
+    "kunyomi": [],
+    "meaning": "Brain",
+    "level": "N2"
+  },
+  {
+    "kanji": "枚",
+    "onyomi": [
+      "まい"
+    ],
+    "kunyomi": [],
+    "meaning": "Flat Objects Counter, ^Flat Object, ^Counter For Flat Objects",
+    "level": "N2"
+  },
+  {
+    "kanji": "禁",
+    "onyomi": [
+      "きん"
+    ],
+    "kunyomi": [],
+    "meaning": "Prohibit, ^Prohibition",
+    "level": "N2"
+  },
+  {
+    "kanji": "喫",
+    "onyomi": [
+      "きつ"
+    ],
+    "kunyomi": [
+      "!の"
+    ],
+    "meaning": "Consume",
+    "level": "N2"
+  },
+  {
+    "kanji": "減",
+    "onyomi": [
+      "げん"
+    ],
+    "kunyomi": [
+      "!へ"
+    ],
+    "meaning": "Decrease",
+    "level": "N2"
+  },
+  {
+    "kanji": "順",
+    "onyomi": [
+      "じゅん"
+    ],
+    "kunyomi": [],
+    "meaning": "Order, ^Sequence",
+    "level": "N2"
+  },
+  {
+    "kanji": "布",
+    "onyomi": [
+      "ふ"
+    ],
+    "kunyomi": [
+      "!ぬの"
+    ],
+    "meaning": "Cloth",
+    "level": "N2"
+  },
+  {
+    "kanji": "詞",
+    "onyomi": [
+      "し"
+    ],
+    "kunyomi": [],
+    "meaning": "Part Of Speech, ^Speech Particle, ^Particle Of Speech, ^Grammar Particle",
+    "level": "N2"
+  },
+  {
+    "kanji": "歴",
+    "onyomi": [
+      "れき"
+    ],
+    "kunyomi": [
+      "!へ"
+    ],
+    "meaning": "Continuation",
+    "level": "N2"
+  },
+  {
+    "kanji": "冊",
+    "onyomi": [
+      "さつ"
+    ],
+    "kunyomi": [],
+    "meaning": "Book Counter, ^Counter For Books, ^Counter For Volumes",
+    "level": "N2"
+  },
+  {
+    "kanji": "宇",
+    "onyomi": [
+      "う"
+    ],
+    "kunyomi": [],
+    "meaning": "Outer Space",
+    "level": "N2"
+  },
+  {
+    "kanji": "団",
+    "onyomi": [
+      "だん",
+      "とん"
+    ],
+    "kunyomi": [],
+    "meaning": "Group",
+    "level": "N2"
+  },
+  {
+    "kanji": "暴",
+    "onyomi": [
+      "ぼう"
+    ],
+    "kunyomi": [
+      "!あば",
+      "!ばく"
+    ],
+    "meaning": "Violence",
+    "level": "N2"
+  },
+  {
+    "kanji": "混",
+    "onyomi": [
+      "こん"
+    ],
+    "kunyomi": [
+      "!ま"
+    ],
+    "meaning": "Mix",
+    "level": "N2"
+  },
+  {
+    "kanji": "乱",
+    "onyomi": [
+      "らん"
+    ],
+    "kunyomi": [
+      "!みだ"
+    ],
+    "meaning": "Riot",
+    "level": "N2"
+  },
+  {
+    "kanji": "改",
+    "onyomi": [
+      "かい"
+    ],
+    "kunyomi": [
+      "!あらた"
+    ],
+    "meaning": "Renew",
+    "level": "N2"
+  },
+  {
+    "kanji": "絡",
+    "onyomi": [
+      "らく"
+    ],
+    "kunyomi": [
+      "!から"
+    ],
+    "meaning": "Entangle, ^Coil Around, ^Entwine",
+    "level": "N2"
+  },
+  {
+    "kanji": "比",
+    "onyomi": [
+      "ひ"
+    ],
+    "kunyomi": [
+      "!くら"
+    ],
+    "meaning": "Compare",
+    "level": "N2"
+  },
+  {
+    "kanji": "被",
+    "onyomi": [
+      "ひ"
+    ],
+    "kunyomi": [
+      "!かぶ"
+    ],
+    "meaning": "Incur",
+    "level": "N2"
+  },
+  {
+    "kanji": "震",
+    "onyomi": [
+      "しん"
+    ],
+    "kunyomi": [
+      "!ふる"
+    ],
+    "meaning": "Earthquake, ^Quake, ^Shake",
+    "level": "N2"
+  },
+  {
+    "kanji": "械",
+    "onyomi": [
+      "かい"
+    ],
+    "kunyomi": [
+      "!かせ"
+    ],
+    "meaning": "Contraption",
+    "level": "N2"
+  },
+  {
+    "kanji": "個",
+    "onyomi": [
+      "こ"
+    ],
+    "kunyomi": [],
+    "meaning": "Individual",
+    "level": "N2"
+  },
+  {
+    "kanji": "圧",
+    "onyomi": [
+      "あつ"
+    ],
+    "kunyomi": [],
+    "meaning": "Pressure",
+    "level": "N2"
+  },
+  {
+    "kanji": "厚",
+    "onyomi": [
+      "!こう"
+    ],
+    "kunyomi": [
+      "あつ"
+    ],
+    "meaning": "Thick",
+    "level": "N2"
+  },
+  {
+    "kanji": "防",
+    "onyomi": [
+      "ぼう"
+    ],
+    "kunyomi": [
+      "!ふせ"
+    ],
+    "meaning": "Prevent, ^Prevention",
+    "level": "N2"
+  },
+  {
+    "kanji": "史",
+    "onyomi": [
+      "し"
+    ],
+    "kunyomi": [],
+    "meaning": "History",
+    "level": "N2"
+  },
+  {
+    "kanji": "委",
+    "onyomi": [
+      "い"
+    ],
+    "kunyomi": [],
+    "meaning": "Committee",
+    "level": "N2"
+  },
+  {
+    "kanji": "査",
+    "onyomi": [
+      "さ"
+    ],
+    "kunyomi": [],
+    "meaning": "Inspect, ^Investigate, ^Inspection, ^Investigation",
+    "level": "N2"
+  },
+  {
+    "kanji": "総",
+    "onyomi": [
+      "そう"
+    ],
+    "kunyomi": [],
+    "meaning": "Whole",
+    "level": "N2"
+  },
+  {
+    "kanji": "設",
+    "onyomi": [
+      "せつ"
+    ],
+    "kunyomi": [
+      "!もう"
+    ],
+    "meaning": "Establish",
+    "level": "N2"
+  },
+  {
+    "kanji": "省",
+    "onyomi": [
+      "しょう",
+      "^せい"
+    ],
+    "kunyomi": [
+      "!はぶ"
+    ],
+    "meaning": "Conserve",
+    "level": "N2"
+  },
+  {
+    "kanji": "税",
+    "onyomi": [
+      "ぜい"
+    ],
+    "kunyomi": [],
+    "meaning": "Tax",
+    "level": "N2"
+  },
+  {
+    "kanji": "各",
+    "onyomi": [
+      "かく"
+    ],
+    "kunyomi": [
+      "!おの"
+    ],
+    "meaning": "Each",
+    "level": "N2"
+  },
+  {
+    "kanji": "勢",
+    "onyomi": [
+      "せい",
+      "せ"
+    ],
+    "kunyomi": [
+      "!いきお"
+    ],
+    "meaning": "Force",
+    "level": "N2"
+  },
+  {
+    "kanji": "営",
+    "onyomi": [
+      "えい"
+    ],
+    "kunyomi": [
+      "!いとな"
+    ],
+    "meaning": "Manage",
+    "level": "N2"
+  },
+  {
+    "kanji": "領",
+    "onyomi": [
+      "りょう"
+    ],
+    "kunyomi": [],
+    "meaning": "Territory",
+    "level": "N2"
+  },
+  {
+    "kanji": "副",
+    "onyomi": [
+      "ふく"
+    ],
+    "kunyomi": [],
+    "meaning": "Vice, ^Side",
+    "level": "N2"
+  },
+  {
+    "kanji": "域",
+    "onyomi": [
+      "いき"
+    ],
+    "kunyomi": [],
+    "meaning": "Region, ^Boundary",
+    "level": "N2"
+  },
+  {
+    "kanji": "停",
+    "onyomi": [
+      "てい"
+    ],
+    "kunyomi": [],
+    "meaning": "Halt",
+    "level": "N2"
+  },
+  {
+    "kanji": "革",
+    "onyomi": [
+      "かく"
+    ],
+    "kunyomi": [
+      "!かわ"
+    ],
+    "meaning": "Leather",
+    "level": "N2"
+  },
+  {
+    "kanji": "律",
+    "onyomi": [
+      "りつ"
+    ],
+    "kunyomi": [],
+    "meaning": "Law",
+    "level": "N2"
+  },
+  {
+    "kanji": "準",
+    "onyomi": [
+      "じゅん"
+    ],
+    "kunyomi": [],
+    "meaning": "Standard",
+    "level": "N2"
+  },
+  {
+    "kanji": "則",
+    "onyomi": [
+      "そく"
+    ],
+    "kunyomi": [
+      "!のっと"
+    ],
+    "meaning": "Rule",
+    "level": "N2"
+  },
+  {
+    "kanji": "導",
+    "onyomi": [
+      "どう"
+    ],
+    "kunyomi": [
+      "!みちび"
+    ],
+    "meaning": "Lead",
+    "level": "N2"
+  },
+  {
+    "kanji": "乳",
+    "onyomi": [
+      "にゅう"
+    ],
+    "kunyomi": [
+      "!ちち"
+    ],
+    "meaning": "Milk",
+    "level": "N2"
+  },
+  {
+    "kanji": "城",
+    "onyomi": [
+      "!じょう"
+    ],
+    "kunyomi": [
+      "しろ"
+    ],
+    "meaning": "Castle",
+    "level": "N2"
+  },
+  {
+    "kanji": "担",
+    "onyomi": [
+      "たん"
+    ],
+    "kunyomi": [
+      "!にな",
+      "!かつ"
+    ],
+    "meaning": "Carry, ^Bear",
+    "level": "N2"
+  },
+  {
+    "kanji": "額",
+    "onyomi": [
+      "がく"
+    ],
+    "kunyomi": [
+      "!ひたい"
+    ],
+    "meaning": "Amount, ^Framed Picture, ^Forehead",
+    "level": "N2"
+  },
+  {
+    "kanji": "輸",
+    "onyomi": [
+      "ゆ"
+    ],
+    "kunyomi": [],
+    "meaning": "Transport",
+    "level": "N2"
+  },
+  {
+    "kanji": "燃",
+    "onyomi": [
+      "ねん"
+    ],
+    "kunyomi": [
+      "!も"
+    ],
+    "meaning": "Burn",
+    "level": "N2"
+  },
+  {
+    "kanji": "祝",
+    "onyomi": [
+      "しゅく",
+      "^しゅう"
+    ],
+    "kunyomi": [
+      "!いわ"
+    ],
+    "meaning": "Celebrate",
+    "level": "N2"
+  },
+  {
+    "kanji": "届",
+    "onyomi": [],
+    "kunyomi": [
+      "とど"
+    ],
+    "meaning": "Deliver",
+    "level": "N2"
+  },
+  {
+    "kanji": "肩",
+    "onyomi": [
+      "!けん"
+    ],
+    "kunyomi": [
+      "かた"
+    ],
+    "meaning": "Shoulder",
+    "level": "N2"
+  },
+  {
+    "kanji": "腕",
+    "onyomi": [
+      "!わん"
+    ],
+    "kunyomi": [
+      "うで"
+    ],
+    "meaning": "Arm",
+    "level": "N2"
+  },
+  {
+    "kanji": "腰",
+    "onyomi": [
+      "!よう"
+    ],
+    "kunyomi": [
+      "こし"
+    ],
+    "meaning": "Waist",
+    "level": "N2"
+  },
+  {
+    "kanji": "触",
+    "onyomi": [
+      "しょく"
+    ],
+    "kunyomi": [
+      "!さわ",
+      "!ふ"
+    ],
+    "meaning": "Touch",
+    "level": "N2"
+  },
+  {
+    "kanji": "層",
+    "onyomi": [
+      "そう"
+    ],
+    "kunyomi": [],
+    "meaning": "Layer",
+    "level": "N2"
+  },
+  {
+    "kanji": "型",
+    "onyomi": [
+      "けい"
+    ],
+    "kunyomi": [
+      "!かた"
+    ],
+    "meaning": "Model, ^Type",
+    "level": "N2"
+  },
+  {
+    "kanji": "庁",
+    "onyomi": [
+      "ちょう"
+    ],
+    "kunyomi": [],
+    "meaning": "Agency, ^Government Office",
+    "level": "N2"
+  },
+  {
+    "kanji": "管",
+    "onyomi": [
+      "かん"
+    ],
+    "kunyomi": [
+      "!くだ"
+    ],
+    "meaning": "Pipe",
+    "level": "N2"
+  },
+  {
+    "kanji": "象",
+    "onyomi": [
+      "しょう",
+      "ぞう"
+    ],
+    "kunyomi": [],
+    "meaning": "Elephant, ^Phenomenon",
+    "level": "N2"
+  },
+  {
+    "kanji": "量",
+    "onyomi": [
+      "りょう"
+    ],
+    "kunyomi": [
+      "!はか"
+    ],
+    "meaning": "Quantity, ^Amount",
+    "level": "N2"
+  },
+  {
+    "kanji": "境",
+    "onyomi": [
+      "きょう"
+    ],
+    "kunyomi": [
+      "!さかい"
+    ],
+    "meaning": "Boundary",
+    "level": "N2"
+  },
+  {
+    "kanji": "武",
+    "onyomi": [
+      "ぶ",
+      "^む"
+    ],
+    "kunyomi": [
+      "!たけ"
+    ],
+    "meaning": "Military",
+    "level": "N2"
+  },
+  {
+    "kanji": "述",
+    "onyomi": [
+      "じゅつ"
+    ],
+    "kunyomi": [
+      "!の"
+    ],
+    "meaning": "Mention",
+    "level": "N2"
+  },
+  {
+    "kanji": "販",
+    "onyomi": [
+      "はん"
+    ],
+    "kunyomi": [],
+    "meaning": "Sell",
+    "level": "N2"
+  },
+  {
+    "kanji": "含",
+    "onyomi": [
+      "がん"
+    ],
+    "kunyomi": [
+      "!ふく"
+    ],
+    "meaning": "Include",
+    "level": "N2"
+  },
+  {
+    "kanji": "況",
+    "onyomi": [
+      "きょう"
+    ],
+    "kunyomi": [],
+    "meaning": "Condition",
+    "level": "N2"
+  },
+  {
+    "kanji": "補",
+    "onyomi": [
+      "ほ"
+    ],
+    "kunyomi": [
+      "!おぎな"
+    ],
+    "meaning": "Supplement",
+    "level": "N2"
+  },
+  {
+    "kanji": "効",
+    "onyomi": [
+      "こう"
+    ],
+    "kunyomi": [
+      "!き"
+    ],
+    "meaning": "Effective",
+    "level": "N2"
+  },
+  {
+    "kanji": "豊",
+    "onyomi": [
+      "ほう"
+    ],
+    "kunyomi": [
+      "!ゆた"
+    ],
+    "meaning": "Plentiful",
+    "level": "N2"
+  },
+  {
+    "kanji": "巻",
+    "onyomi": [
+      "かん"
+    ],
+    "kunyomi": [
+      "!ま"
+    ],
+    "meaning": "Scroll",
+    "level": "N2"
+  },
+  {
+    "kanji": "捜",
+    "onyomi": [
+      "そう"
+    ],
+    "kunyomi": [
+      "!さが"
+    ],
+    "meaning": "Search",
+    "level": "N2"
+  },
+  {
+    "kanji": "替",
+    "onyomi": [
+      "!たい"
+    ],
+    "kunyomi": [
+      "か"
+    ],
+    "meaning": "Replace, ^Exchange",
+    "level": "N2"
+  },
+  {
+    "kanji": "造",
+    "onyomi": [
+      "ぞう"
+    ],
+    "kunyomi": [
+      "!つく"
+    ],
+    "meaning": "Create",
+    "level": "N2"
+  },
+  {
+    "kanji": "印",
+    "onyomi": [
+      "いん"
+    ],
+    "kunyomi": [
+      "!しるし"
+    ],
+    "meaning": "Seal, ^Mark",
+    "level": "N2"
+  },
+  {
+    "kanji": "復",
+    "onyomi": [
+      "ふく"
+    ],
+    "kunyomi": [],
+    "meaning": "Restore",
+    "level": "N2"
+  },
+  {
+    "kanji": "筆",
+    "onyomi": [
+      "ひつ"
+    ],
+    "kunyomi": [
+      "!ふで"
+    ],
+    "meaning": "Writing Brush",
+    "level": "N2"
+  },
+  {
+    "kanji": "貯",
+    "onyomi": [
+      "ちょ"
+    ],
+    "kunyomi": [
+      "!たくわ"
+    ],
+    "meaning": "Savings",
+    "level": "N2"
+  },
+  {
+    "kanji": "刺",
+    "onyomi": [
+      "し"
+    ],
+    "kunyomi": [
+      "!さ"
+    ],
+    "meaning": "Stab",
+    "level": "N2"
+  },
+  {
+    "kanji": "郵",
+    "onyomi": [
+      "ゆう"
+    ],
+    "kunyomi": [],
+    "meaning": "Mail",
+    "level": "N2"
+  },
+  {
+    "kanji": "針",
+    "onyomi": [
+      "しん"
+    ],
+    "kunyomi": [
+      "!はり"
+    ],
+    "meaning": "Needle",
+    "level": "N2"
+  },
+  {
+    "kanji": "菓",
+    "onyomi": [
+      "か"
+    ],
+    "kunyomi": [],
+    "meaning": "Cake",
+    "level": "N2"
+  },
+  {
+    "kanji": "河",
+    "onyomi": [
+      "か"
+    ],
+    "kunyomi": [
+      "!かわ"
+    ],
+    "meaning": "River",
+    "level": "N2"
+  },
+  {
+    "kanji": "汗",
+    "onyomi": [
+      "!かん"
+    ],
+    "kunyomi": [
+      "あせ"
+    ],
+    "meaning": "Sweat",
+    "level": "N2"
+  },
+  {
+    "kanji": "再",
+    "onyomi": [
+      "さ",
+      "さい"
+    ],
+    "kunyomi": [
+      "!ふたた"
+    ],
+    "meaning": "Again",
+    "level": "N2"
+  },
+  {
+    "kanji": "接",
+    "onyomi": [
+      "せつ"
+    ],
+    "kunyomi": [
+      "!つ"
+    ],
+    "meaning": "Adjoin",
+    "level": "N2"
+  },
+  {
+    "kanji": "占",
+    "onyomi": [
+      "せん"
+    ],
+    "kunyomi": [
+      "!うらな",
+      "!し"
+    ],
+    "meaning": "Fortune, ^Occupy",
+    "level": "N2"
+  },
+  {
+    "kanji": "胃",
+    "onyomi": [
+      "い"
+    ],
+    "kunyomi": [],
+    "meaning": "Stomach",
+    "level": "N2"
+  },
+  {
+    "kanji": "悩",
+    "onyomi": [
+      "!のう"
+    ],
+    "kunyomi": [
+      "なや"
+    ],
+    "meaning": "Worry",
+    "level": "N2"
+  },
+  {
+    "kanji": "昇",
+    "onyomi": [
+      "しょう"
+    ],
+    "kunyomi": [
+      "!のぼ"
+    ],
+    "meaning": "Ascend",
+    "level": "N2"
+  },
+  {
+    "kanji": "濃",
+    "onyomi": [
+      "のう"
+    ],
+    "kunyomi": [
+      "!こ"
+    ],
+    "meaning": "Thick",
+    "level": "N2"
+  },
+  {
+    "kanji": "極",
+    "onyomi": [
+      "きょく",
+      "ごく"
+    ],
+    "kunyomi": [
+      "!きわ"
+    ],
+    "meaning": "Extreme",
+    "level": "N2"
+  },
+  {
+    "kanji": "逆",
+    "onyomi": [
+      "ぎゃく"
+    ],
+    "kunyomi": [
+      "!さか"
+    ],
+    "meaning": "Reverse",
+    "level": "N2"
+  },
+  {
+    "kanji": "巨",
+    "onyomi": [
+      "きょ"
+    ],
+    "kunyomi": [],
+    "meaning": "Giant",
+    "level": "N2"
+  },
+  {
+    "kanji": "庫",
+    "onyomi": [
+      "こ"
+    ],
+    "kunyomi": [
+      "!くら"
+    ],
+    "meaning": "Storage, ^Warehouse",
+    "level": "N2"
+  },
+  {
+    "kanji": "児",
+    "onyomi": [
+      "じ"
+    ],
+    "kunyomi": [
+      "!こ"
+    ],
+    "meaning": "Child",
+    "level": "N2"
+  },
+  {
+    "kanji": "凍",
+    "onyomi": [
+      "とう"
+    ],
+    "kunyomi": [
+      "!こお",
+      "!こご"
+    ],
+    "meaning": "Frozen",
+    "level": "N2"
+  },
+  {
+    "kanji": "幼",
+    "onyomi": [
+      "よう"
+    ],
+    "kunyomi": [
+      "!おさな"
+    ],
+    "meaning": "Infancy, ^Child",
+    "level": "N2"
+  },
+  {
+    "kanji": "清",
+    "onyomi": [
+      "せい",
+      "しょう",
+      "しん"
+    ],
+    "kunyomi": [
+      "!きよ"
+    ],
+    "meaning": "Pure",
+    "level": "N2"
+  },
+  {
+    "kanji": "録",
+    "onyomi": [
+      "ろく"
+    ],
+    "kunyomi": [],
+    "meaning": "Record",
+    "level": "N2"
+  },
+  {
+    "kanji": "券",
+    "onyomi": [
+      "けん"
+    ],
+    "kunyomi": [],
+    "meaning": "Ticket",
+    "level": "N2"
+  },
+  {
+    "kanji": "移",
+    "onyomi": [
+      "い"
+    ],
+    "kunyomi": [
+      "!うつ"
+    ],
+    "meaning": "Shift",
+    "level": "N2"
+  },
+  {
+    "kanji": "並",
+    "onyomi": [
+      "へい"
+    ],
+    "kunyomi": [
+      "!なら",
+      "!なみ"
+    ],
+    "meaning": "Line Up",
+    "level": "N2"
+  },
+  {
+    "kanji": "乾",
+    "onyomi": [
+      "かん"
+    ],
+    "kunyomi": [
+      "!かわ",
+      "!ほ"
+    ],
+    "meaning": "Dry",
+    "level": "N2"
+  },
+  {
+    "kanji": "欧",
+    "onyomi": [
+      "おう"
+    ],
+    "kunyomi": [],
+    "meaning": "Europe",
+    "level": "N2"
+  },
+  {
+    "kanji": "臣",
+    "onyomi": [
+      "しん",
+      "じん"
+    ],
+    "kunyomi": [],
+    "meaning": "Servant, ^Retainer",
+    "level": "N2"
+  },
+  {
+    "kanji": "略",
+    "onyomi": [
+      "りゃく"
+    ],
+    "kunyomi": [],
+    "meaning": "Abbreviation, ^Abbreviate",
+    "level": "N2"
+  },
+  {
+    "kanji": "航",
+    "onyomi": [
+      "こう"
+    ],
+    "kunyomi": [],
+    "meaning": "Navigation",
+    "level": "N2"
+  },
+  {
+    "kanji": "板",
+    "onyomi": [
+      "はん"
+    ],
+    "kunyomi": [
+      "!いた"
+    ],
+    "meaning": "Board",
+    "level": "N2"
+  },
+  {
+    "kanji": "詰",
+    "onyomi": [
+      "!きつ",
+      "!きち"
+    ],
+    "kunyomi": [
+      "つ",
+      "^づ"
+    ],
+    "meaning": "Stuffed",
+    "level": "N2"
+  },
+  {
+    "kanji": "照",
+    "onyomi": [
+      "しょう"
+    ],
+    "kunyomi": [
+      "!て"
+    ],
+    "meaning": "Illuminate",
+    "level": "N2"
+  },
+  {
+    "kanji": "快",
+    "onyomi": [
+      "かい"
+    ],
+    "kunyomi": [
+      "!こころよ"
+    ],
+    "meaning": "Pleasant",
+    "level": "N2"
+  },
+  {
+    "kanji": "版",
+    "onyomi": [
+      "はん"
+    ],
+    "kunyomi": [],
+    "meaning": "Edition",
+    "level": "N2"
+  },
+  {
+    "kanji": "預",
+    "onyomi": [
+      "よ"
+    ],
+    "kunyomi": [
+      "!あず"
+    ],
+    "meaning": "Deposit",
+    "level": "N2"
+  },
+  {
+    "kanji": "延",
+    "onyomi": [
+      "えん"
+    ],
+    "kunyomi": [
+      "!のば",
+      "!の"
+    ],
+    "meaning": "Prolong",
+    "level": "N2"
+  },
+  {
+    "kanji": "翌",
+    "onyomi": [
+      "よく"
+    ],
+    "kunyomi": [],
+    "meaning": "The Following, ^Following, ^Next",
+    "level": "N2"
+  },
+  {
+    "kanji": "符",
+    "onyomi": [
+      "ふ"
+    ],
+    "kunyomi": [],
+    "meaning": "Token",
+    "level": "N2"
+  },
+  {
+    "kanji": "編",
+    "onyomi": [
+      "へん"
+    ],
+    "kunyomi": [
+      "!あ"
+    ],
+    "meaning": "Knit",
+    "level": "N2"
+  },
+  {
+    "kanji": "普",
+    "onyomi": [
+      "ふ"
+    ],
+    "kunyomi": [],
+    "meaning": "Normal",
+    "level": "N2"
+  },
+  {
+    "kanji": "掃",
+    "onyomi": [
+      "そう"
+    ],
+    "kunyomi": [
+      "!は"
+    ],
+    "meaning": "Sweep",
+    "level": "N2"
+  },
+  {
+    "kanji": "泥",
+    "onyomi": [
+      "でい"
+    ],
+    "kunyomi": [
+      "!どろ"
+    ],
+    "meaning": "Mud",
+    "level": "N2"
+  },
+  {
+    "kanji": "棒",
+    "onyomi": [
+      "ぼう"
+    ],
+    "kunyomi": [],
+    "meaning": "Pole, ^Rod, ^Wooden Pole",
+    "level": "N2"
+  },
+  {
+    "kanji": "孫",
+    "onyomi": [
+      "そん"
+    ],
+    "kunyomi": [
+      "!まご"
+    ],
+    "meaning": "Grandchild",
+    "level": "N2"
+  },
+  {
+    "kanji": "帯",
+    "onyomi": [
+      "たい"
+    ],
+    "kunyomi": [
+      "!おび"
+    ],
+    "meaning": "Belt",
+    "level": "N2"
+  },
+  {
+    "kanji": "粉",
+    "onyomi": [
+      "ふん"
+    ],
+    "kunyomi": [
+      "!こな",
+      "!こ"
+    ],
+    "meaning": "Powder",
+    "level": "N2"
+  },
+  {
+    "kanji": "菜",
+    "onyomi": [
+      "さい"
+    ],
+    "kunyomi": [
+      "!な"
+    ],
+    "meaning": "Vegetable",
+    "level": "N2"
+  },
+  {
+    "kanji": "貨",
+    "onyomi": [
+      "か"
+    ],
+    "kunyomi": [],
+    "meaning": "Freight",
+    "level": "N2"
+  },
+  {
+    "kanji": "陸",
+    "onyomi": [
+      "りく"
+    ],
+    "kunyomi": [],
+    "meaning": "Land",
+    "level": "N2"
+  },
+  {
+    "kanji": "均",
+    "onyomi": [
+      "きん"
+    ],
+    "kunyomi": [
+      "!ひと"
+    ],
+    "meaning": "Equal",
+    "level": "N2"
+  },
+  {
+    "kanji": "採",
+    "onyomi": [
+      "さい"
+    ],
+    "kunyomi": [
+      "!と"
+    ],
+    "meaning": "Gather",
+    "level": "N2"
+  },
+  {
+    "kanji": "永",
+    "onyomi": [
+      "えい"
+    ],
+    "kunyomi": [],
+    "meaning": "Eternity",
+    "level": "N2"
+  },
+  {
+    "kanji": "液",
+    "onyomi": [
+      "えき"
+    ],
+    "kunyomi": [],
+    "meaning": "Fluid, ^Liquid",
+    "level": "N2"
+  },
+  {
+    "kanji": "績",
+    "onyomi": [
+      "せき"
+    ],
+    "kunyomi": [],
+    "meaning": "Exploits",
+    "level": "N2"
+  },
+  {
+    "kanji": "複",
+    "onyomi": [
+      "ふく"
+    ],
+    "kunyomi": [],
+    "meaning": "Duplicate",
+    "level": "N2"
+  },
+  {
+    "kanji": "党",
+    "onyomi": [
+      "とう"
+    ],
+    "kunyomi": [],
+    "meaning": "Group",
+    "level": "N2"
+  },
+  {
+    "kanji": "卵",
+    "onyomi": [
+      "!らん"
+    ],
+    "kunyomi": [
+      "たまご"
+    ],
+    "meaning": "Egg",
+    "level": "N2"
+  },
+  {
+    "kanji": "捨",
+    "onyomi": [
+      "!しゃ"
+    ],
+    "kunyomi": [
+      "す"
+    ],
+    "meaning": "Throw Away",
+    "level": "N2"
+  },
+  {
+    "kanji": "汚",
+    "onyomi": [
+      "お"
+    ],
+    "kunyomi": [
+      "!よご",
+      "!きたな",
+      "!けが"
+    ],
+    "meaning": "Dirty",
+    "level": "N2"
+  },
+  {
+    "kanji": "机",
+    "onyomi": [
+      "!き"
+    ],
+    "kunyomi": [
+      "つくえ"
+    ],
+    "meaning": "Desk",
+    "level": "N2"
+  },
+  {
+    "kanji": "簡",
+    "onyomi": [
+      "かん"
+    ],
+    "kunyomi": [],
+    "meaning": "Simplicity",
+    "level": "N2"
+  },
+  {
+    "kanji": "誌",
+    "onyomi": [
+      "し"
+    ],
+    "kunyomi": [],
+    "meaning": "Magazine",
+    "level": "N2"
+  },
+  {
+    "kanji": "宝",
+    "onyomi": [
+      "ほう"
+    ],
+    "kunyomi": [
+      "!たから"
+    ],
+    "meaning": "Treasure",
+    "level": "N2"
+  },
+  {
+    "kanji": "尊",
+    "onyomi": [
+      "そん"
+    ],
+    "kunyomi": [
+      "!とうと",
+      "!たっと"
+    ],
+    "meaning": "Revered",
+    "level": "N2"
+  },
+  {
+    "kanji": "敬",
+    "onyomi": [
+      "けい"
+    ],
+    "kunyomi": [
+      "!うやま"
+    ],
+    "meaning": "Respect",
+    "level": "N2"
+  },
+  {
+    "kanji": "灰",
+    "onyomi": [
+      "!かい"
+    ],
+    "kunyomi": [
+      "はい"
+    ],
+    "meaning": "Ashes",
+    "level": "N2"
+  },
+  {
+    "kanji": "砂",
+    "onyomi": [
+      "さ"
+    ],
+    "kunyomi": [
+      "!すな"
+    ],
+    "meaning": "Sand",
+    "level": "N2"
+  },
+  {
+    "kanji": "著",
+    "onyomi": [
+      "ちょ"
+    ],
+    "kunyomi": [
+      "!いちじる",
+      "!あらわ"
+    ],
+    "meaning": "Author",
+    "level": "N2"
+  },
+  {
+    "kanji": "蒸",
+    "onyomi": [
+      "じょう"
+    ],
+    "kunyomi": [
+      "!む"
+    ],
+    "meaning": "Steam",
+    "level": "N2"
+  },
+  {
+    "kanji": "蔵",
+    "onyomi": [
+      "ぞう"
+    ],
+    "kunyomi": [
+      "!くら"
+    ],
+    "meaning": "Storehouse",
+    "level": "N2"
+  },
+  {
+    "kanji": "装",
+    "onyomi": [
+      "そう",
+      "^しょう"
+    ],
+    "kunyomi": [
+      "!よそお"
+    ],
+    "meaning": "Attire",
+    "level": "N2"
+  },
+  {
+    "kanji": "裏",
+    "onyomi": [
+      "!り"
+    ],
+    "kunyomi": [
+      "うら"
+    ],
+    "meaning": "Backside, ^Underside, ^Reverse",
+    "level": "N2"
+  },
+  {
+    "kanji": "諸",
+    "onyomi": [
+      "しょ"
+    ],
+    "kunyomi": [
+      "!もろ"
+    ],
+    "meaning": "Various",
+    "level": "N2"
+  },
+  {
+    "kanji": "臓",
+    "onyomi": [
+      "ぞう"
+    ],
+    "kunyomi": [],
+    "meaning": "Internal Organs",
+    "level": "N2"
+  },
+  {
+    "kanji": "純",
+    "onyomi": [
+      "じゅん"
+    ],
+    "kunyomi": [],
+    "meaning": "Pure",
+    "level": "N2"
+  },
+  {
+    "kanji": "紅",
+    "onyomi": [
+      "こう"
+    ],
+    "kunyomi": [
+      "!べに",
+      "!くれない"
+    ],
+    "meaning": "Deep Red, ^Crimson",
+    "level": "N2"
+  },
+  {
+    "kanji": "拝",
+    "onyomi": [
+      "はい"
+    ],
+    "kunyomi": [
+      "!おが"
+    ],
+    "meaning": "Worship",
+    "level": "N2"
+  },
+  {
+    "kanji": "劇",
+    "onyomi": [
+      "げき"
+    ],
+    "kunyomi": [],
+    "meaning": "Drama",
+    "level": "N2"
+  },
+  {
+    "kanji": "承",
+    "onyomi": [
+      "しょう"
+    ],
+    "kunyomi": [
+      "!うけたまわ"
+    ],
+    "meaning": "Consent",
+    "level": "N2"
+  },
+  {
+    "kanji": "損",
+    "onyomi": [
+      "そん"
+    ],
+    "kunyomi": [
+      "!そこ"
+    ],
+    "meaning": "Loss",
+    "level": "N2"
+  },
+  {
+    "kanji": "枝",
+    "onyomi": [
+      "し"
+    ],
+    "kunyomi": [
+      "!えだ"
+    ],
+    "meaning": "Branch",
+    "level": "N2"
+  },
+  {
+    "kanji": "測",
+    "onyomi": [
+      "そく"
+    ],
+    "kunyomi": [
+      "!はか"
+    ],
+    "meaning": "Measure",
+    "level": "N2"
+  },
+  {
+    "kanji": "講",
+    "onyomi": [
+      "こう"
+    ],
+    "kunyomi": [],
+    "meaning": "Lecture",
+    "level": "N2"
+  },
+  {
+    "kanji": "紹",
+    "onyomi": [
+      "しょう"
+    ],
+    "kunyomi": [],
+    "meaning": "Introduce",
+    "level": "N2"
+  },
+  {
+    "kanji": "介",
+    "onyomi": [
+      "かい"
+    ],
+    "kunyomi": [],
+    "meaning": "Jammed In",
+    "level": "N2"
+  },
+  {
+    "kanji": "湖",
+    "onyomi": [
+      "こ"
+    ],
+    "kunyomi": [
+      "!みずうみ"
+    ],
+    "meaning": "Lake",
+    "level": "N2"
+  },
+  {
+    "kanji": "銅",
+    "onyomi": [
+      "どう"
+    ],
+    "kunyomi": [
+      "!あかがね"
+    ],
+    "meaning": "Copper",
+    "level": "N2"
+  },
+  {
+    "kanji": "油",
+    "onyomi": [
+      "ゆ"
+    ],
+    "kunyomi": [
+      "!あぶら"
+    ],
+    "meaning": "Oil",
+    "level": "N2"
+  },
+  {
+    "kanji": "旧",
+    "onyomi": [
+      "きゅう"
+    ],
+    "kunyomi": [],
+    "meaning": "Former",
+    "level": "N2"
+  },
+  {
+    "kanji": "姓",
+    "onyomi": [
+      "せい",
+      "しょう"
+    ],
+    "kunyomi": [],
+    "meaning": "Surname, ^Family Name",
+    "level": "N2"
+  },
+  {
+    "kanji": "貿",
+    "onyomi": [
+      "ぼう"
+    ],
+    "kunyomi": [],
+    "meaning": "Trade",
+    "level": "N2"
+  },
+  {
+    "kanji": "将",
+    "onyomi": [
+      "しょう"
+    ],
+    "kunyomi": [],
+    "meaning": "Commander",
+    "level": "N2"
+  },
+  {
+    "kanji": "伸",
+    "onyomi": [
+      "!しん"
+    ],
+    "kunyomi": [
+      "の"
+    ],
+    "meaning": "Stretch",
+    "level": "N2"
+  },
+  {
+    "kanji": "幅",
+    "onyomi": [
+      "!ふく"
+    ],
+    "kunyomi": [
+      "はば"
+    ],
+    "meaning": "Width",
+    "level": "N2"
+  },
+  {
+    "kanji": "甘",
+    "onyomi": [
+      "!かん"
+    ],
+    "kunyomi": [
+      "あま"
+    ],
+    "meaning": "Sweet",
+    "level": "N2"
+  },
+  {
+    "kanji": "換",
+    "onyomi": [
+      "かん"
+    ],
+    "kunyomi": [
+      "!か"
+    ],
+    "meaning": "Exchange",
+    "level": "N2"
+  },
+  {
+    "kanji": "療",
+    "onyomi": [
+      "りょう"
+    ],
+    "kunyomi": [],
+    "meaning": "Heal",
+    "level": "N2"
+  },
+  {
+    "kanji": "般",
+    "onyomi": [
+      "はん"
+    ],
+    "kunyomi": [],
+    "meaning": "Generally, ^General",
+    "level": "N2"
+  },
+  {
+    "kanji": "依",
+    "onyomi": [
+      "い"
+    ],
+    "kunyomi": [
+      "!よ"
+    ],
+    "meaning": "Reliant, ^Dependent",
+    "level": "N2"
+  },
+  {
+    "kanji": "漁",
+    "onyomi": [
+      "ぎょ",
+      "りょう"
+    ],
+    "kunyomi": [
+      "!あさ"
+    ],
+    "meaning": "Fishing",
+    "level": "N2"
+  },
+  {
+    "kanji": "募",
+    "onyomi": [
+      "ぼ"
+    ],
+    "kunyomi": [
+      "!つの"
+    ],
+    "meaning": "Recruit",
+    "level": "N2"
+  },
+  {
+    "kanji": "患",
+    "onyomi": [
+      "かん"
+    ],
+    "kunyomi": [
+      "!わずら"
+    ],
+    "meaning": "Afflicted",
+    "level": "N2"
+  },
+  {
+    "kanji": "湾",
+    "onyomi": [
+      "わん"
+    ],
+    "kunyomi": [],
+    "meaning": "Gulf",
+    "level": "N2"
+  },
+  {
+    "kanji": "爆",
+    "onyomi": [
+      "ばく"
+    ],
+    "kunyomi": [
+      "!は"
+    ],
+    "meaning": "Explode",
+    "level": "N2"
+  },
+  {
+    "kanji": "跡",
+    "onyomi": [
+      "せき"
+    ],
+    "kunyomi": [
+      "!あと"
+    ],
+    "meaning": "Traces",
+    "level": "N2"
+  },
+  {
+    "kanji": "香",
+    "onyomi": [
+      "こう",
+      "^きょう"
+    ],
+    "kunyomi": [
+      "!かお",
+      "!か"
+    ],
+    "meaning": "Fragrance",
+    "level": "N2"
+  },
+  {
+    "kanji": "兆",
+    "onyomi": [
+      "ちょう"
+    ],
+    "kunyomi": [
+      "!きざ"
+    ],
+    "meaning": "Omen",
+    "level": "N2"
+  },
+  {
+    "kanji": "齢",
+    "onyomi": [
+      "れい"
+    ],
+    "kunyomi": [
+      "!よわい"
+    ],
+    "meaning": "Age",
+    "level": "N2"
+  },
+  {
+    "kanji": "刊",
+    "onyomi": [
+      "かん"
+    ],
+    "kunyomi": [],
+    "meaning": "Edition",
+    "level": "N2"
+  },
+  {
+    "kanji": "傾",
+    "onyomi": [
+      "けい"
+    ],
+    "kunyomi": [
+      "!かたむ"
+    ],
+    "meaning": "Lean",
+    "level": "N2"
+  },
+  {
+    "kanji": "奥",
+    "onyomi": [
+      "!おう"
+    ],
+    "kunyomi": [
+      "おく"
+    ],
+    "meaning": "Interior",
+    "level": "N2"
+  },
+  {
+    "kanji": "贈",
+    "onyomi": [
+      "ぞう"
+    ],
+    "kunyomi": [
+      "!おく"
+    ],
+    "meaning": "Presents",
+    "level": "N2"
+  },
+  {
+    "kanji": "超",
+    "onyomi": [
+      "ちょう"
+    ],
+    "kunyomi": [
+      "!こ"
+    ],
+    "meaning": "Ultra, ^Super",
+    "level": "N2"
+  },
+  {
+    "kanji": "雇",
+    "onyomi": [
+      "こ"
+    ],
+    "kunyomi": [
+      "!やと"
+    ],
+    "meaning": "Employ",
+    "level": "N2"
+  },
+  {
+    "kanji": "片",
+    "onyomi": [
+      "!へん"
+    ],
+    "kunyomi": [
+      "かた"
+    ],
+    "meaning": "One Sided",
+    "level": "N2"
+  },
+  {
+    "kanji": "群",
+    "onyomi": [
+      "ぐん"
+    ],
+    "kunyomi": [
+      "!む",
+      "!むら"
+    ],
+    "meaning": "Flock",
+    "level": "N2"
+  },
+  {
+    "kanji": "埋",
+    "onyomi": [
+      "!まい"
+    ],
+    "kunyomi": [
+      "う"
+    ],
+    "meaning": "Bury",
+    "level": "N2"
+  },
+  {
+    "kanji": "駐",
+    "onyomi": [
+      "ちゅう"
+    ],
+    "kunyomi": [],
+    "meaning": "Resident",
+    "level": "N2"
+  },
+  {
+    "kanji": "柱",
+    "onyomi": [
+      "ちゅう"
+    ],
+    "kunyomi": [
+      "!はしら"
+    ],
+    "meaning": "Pillar",
+    "level": "N2"
+  },
+  {
+    "kanji": "鋭",
+    "onyomi": [
+      "えい"
+    ],
+    "kunyomi": [
+      "!するど"
+    ],
+    "meaning": "Sharp",
+    "level": "N2"
+  },
+  {
+    "kanji": "殿",
+    "onyomi": [
+      "でん"
+    ],
+    "kunyomi": [
+      "!との",
+      "!どの"
+    ],
+    "meaning": "Milord",
+    "level": "N2"
+  },
+  {
+    "kanji": "薄",
+    "onyomi": [
+      "はく"
+    ],
+    "kunyomi": [
+      "!うす"
+    ],
+    "meaning": "Dilute",
+    "level": "N2"
+  },
+  {
+    "kanji": "伺",
+    "onyomi": [
+      "!し"
+    ],
+    "kunyomi": [
+      "うかが"
+    ],
+    "meaning": "Pay Respects",
+    "level": "N2"
+  },
+  {
+    "kanji": "炭",
+    "onyomi": [
+      "たん"
+    ],
+    "kunyomi": [
+      "!すみ"
+    ],
+    "meaning": "Charcoal",
+    "level": "N2"
+  },
+  {
+    "kanji": "包",
+    "onyomi": [
+      "ほう"
+    ],
+    "kunyomi": [
+      "!つつ",
+      "!くる"
+    ],
+    "meaning": "Wrap",
+    "level": "N2"
+  },
+  {
+    "kanji": "衣",
+    "onyomi": [
+      "い",
+      "え"
+    ],
+    "kunyomi": [
+      "!ころも"
+    ],
+    "meaning": "Clothes",
+    "level": "N2"
+  },
+  {
+    "kanji": "鉱",
+    "onyomi": [
+      "こう"
+    ],
+    "kunyomi": [
+      "!あらがね"
+    ],
+    "meaning": "Mineral",
+    "level": "N2"
+  },
+  {
+    "kanji": "双",
+    "onyomi": [
+      "そう"
+    ],
+    "kunyomi": [
+      "!ふた"
+    ],
+    "meaning": "Pair",
+    "level": "N2"
+  },
+  {
+    "kanji": "床",
+    "onyomi": [
+      "しょう"
+    ],
+    "kunyomi": [
+      "!ゆか",
+      "!とこ"
+    ],
+    "meaning": "Floor",
+    "level": "N2"
+  },
+  {
+    "kanji": "掘",
+    "onyomi": [
+      "くつ"
+    ],
+    "kunyomi": [
+      "!ほ"
+    ],
+    "meaning": "Dig",
+    "level": "N2"
+  },
+  {
+    "kanji": "泊",
+    "onyomi": [
+      "はく"
+    ],
+    "kunyomi": [
+      "!と"
+    ],
+    "meaning": "Overnight",
+    "level": "N2"
+  },
+  {
+    "kanji": "荒",
+    "onyomi": [
+      "!こう"
+    ],
+    "kunyomi": [
+      "あ",
+      "あら"
+    ],
+    "meaning": "Wild",
+    "level": "N2"
+  },
+  {
+    "kanji": "袋",
+    "onyomi": [
+      "!たい"
+    ],
+    "kunyomi": [
+      "ふくろ"
+    ],
+    "meaning": "Sack",
+    "level": "N2"
+  },
+  {
+    "kanji": "珍",
+    "onyomi": [
+      "ちん"
+    ],
+    "kunyomi": [
+      "!めずら"
+    ],
+    "meaning": "Rare",
+    "level": "N2"
+  },
+  {
+    "kanji": "籍",
+    "onyomi": [
+      "せき"
+    ],
+    "kunyomi": [],
+    "meaning": "Enroll",
+    "level": "N2"
+  },
+  {
+    "kanji": "刷",
+    "onyomi": [
+      "さつ"
+    ],
+    "kunyomi": [
+      "!す"
+    ],
+    "meaning": "Printing",
+    "level": "N2"
+  },
+  {
+    "kanji": "封",
+    "onyomi": [
+      "ふう",
+      "ほう"
+    ],
+    "kunyomi": [],
+    "meaning": "Seal, ^Seal In, ^Closing",
+    "level": "N2"
+  },
+  {
+    "kanji": "筒",
+    "onyomi": [
+      "とう"
+    ],
+    "kunyomi": [
+      "!つつ"
+    ],
+    "meaning": "Cylinder",
+    "level": "N2"
+  },
+  {
+    "kanji": "柔",
+    "onyomi": [
+      "じゅう",
+      "^にゅう"
+    ],
+    "kunyomi": [
+      "!やわ"
+    ],
+    "meaning": "Gentle",
+    "level": "N2"
+  },
+  {
+    "kanji": "沈",
+    "onyomi": [
+      "ちん"
+    ],
+    "kunyomi": [
+      "!しず"
+    ],
+    "meaning": "Sink",
+    "level": "N2"
+  },
+  {
+    "kanji": "辛",
+    "onyomi": [
+      "しん"
+    ],
+    "kunyomi": [
+      "!から",
+      "!つら"
+    ],
+    "meaning": "Spicy",
+    "level": "N2"
+  },
+  {
+    "kanji": "匹",
+    "onyomi": [],
+    "kunyomi": [
+      "ひき"
+    ],
+    "meaning": "Small Animal, ^Small Animal Counter",
+    "level": "N2"
+  },
+  {
+    "kanji": "叫",
+    "onyomi": [
+      "きょう"
+    ],
+    "kunyomi": [
+      "!さけ"
+    ],
+    "meaning": "Shout",
+    "level": "N2"
+  },
+  {
+    "kanji": "涙",
+    "onyomi": [
+      "るい"
+    ],
+    "kunyomi": [
+      "!なみだ"
+    ],
+    "meaning": "Teardrop",
+    "level": "N2"
+  },
+  {
+    "kanji": "缶",
+    "onyomi": [
+      "かん"
+    ],
+    "kunyomi": [],
+    "meaning": "Can, ^Tin Can",
+    "level": "N2"
+  },
+  {
+    "kanji": "粒",
+    "onyomi": [
+      "りゅう"
+    ],
+    "kunyomi": [
+      "!つぶ"
+    ],
+    "meaning": "Grains",
+    "level": "N2"
+  },
+  {
+    "kanji": "塔",
+    "onyomi": [
+      "とう"
+    ],
+    "kunyomi": [],
+    "meaning": "Tower",
+    "level": "N2"
+  },
+  {
+    "kanji": "肌",
+    "onyomi": [
+      "!き"
+    ],
+    "kunyomi": [
+      "はだ"
+    ],
+    "meaning": "Skin",
+    "level": "N2"
+  },
+  {
+    "kanji": "舟",
+    "onyomi": [
+      "!しゅう"
+    ],
+    "kunyomi": [
+      "ふね",
+      "ふな"
+    ],
+    "meaning": "Boat",
+    "level": "N2"
+  },
+  {
+    "kanji": "曇",
+    "onyomi": [],
+    "kunyomi": [
+      "くも"
+    ],
+    "meaning": "Cloudy",
+    "level": "N2"
+  },
+  {
+    "kanji": "磨",
+    "onyomi": [
+      "!ま"
+    ],
+    "kunyomi": [
+      "みが"
+    ],
+    "meaning": "Polish",
+    "level": "N2"
+  },
+  {
+    "kanji": "湿",
+    "onyomi": [
+      "しつ"
+    ],
+    "kunyomi": [
+      "!しめ"
+    ],
+    "meaning": "Damp",
+    "level": "N2"
+  },
+  {
+    "kanji": "硬",
+    "onyomi": [
+      "こう"
+    ],
+    "kunyomi": [
+      "!かた"
+    ],
+    "meaning": "Stiff",
+    "level": "N2"
+  },
+  {
+    "kanji": "鈍",
+    "onyomi": [
+      "どん"
+    ],
+    "kunyomi": [
+      "!にぶ",
+      "!のろ"
+    ],
+    "meaning": "Dull",
+    "level": "N2"
+  },
+  {
+    "kanji": "涼",
+    "onyomi": [
+      "りょう"
+    ],
+    "kunyomi": [
+      "!すず"
+    ],
+    "meaning": "Cool",
+    "level": "N2"
+  },
+  {
+    "kanji": "零",
+    "onyomi": [
+      "れい"
+    ],
+    "kunyomi": [
+      "!こぼ"
+    ],
+    "meaning": "Zero, ^Spill",
+    "level": "N2"
+  },
+  {
+    "kanji": "綿",
+    "onyomi": [
+      "めん"
+    ],
+    "kunyomi": [
+      "!わた"
+    ],
+    "meaning": "Cotton",
+    "level": "N2"
+  },
+  {
+    "kanji": "帽",
+    "onyomi": [
+      "ぼう"
+    ],
+    "kunyomi": [],
+    "meaning": "Hat",
+    "level": "N2"
+  },
+  {
+    "kanji": "憎",
+    "onyomi": [
+      "ぞう"
+    ],
+    "kunyomi": [
+      "!にく"
+    ],
+    "meaning": "Hate",
+    "level": "N2"
+  },
+  {
+    "kanji": "滴",
+    "onyomi": [
+      "てき"
+    ],
+    "kunyomi": [
+      "!したた",
+      "!しずく"
+    ],
+    "meaning": "Drip",
+    "level": "N2"
+  },
+  {
+    "kanji": "畳",
+    "onyomi": [
+      "じょう"
+    ],
+    "kunyomi": [
+      "!たたみ"
+    ],
+    "meaning": "Tatami Mat",
+    "level": "N2"
+  },
+  {
+    "kanji": "畜",
+    "onyomi": [
+      "ちく"
+    ],
+    "kunyomi": [],
+    "meaning": "Livestock",
+    "level": "N2"
+  },
+  {
+    "kanji": "溶",
+    "onyomi": [
+      "よう"
+    ],
+    "kunyomi": [
+      "!と"
+    ],
+    "meaning": "Melt",
+    "level": "N2"
+  },
+  {
+    "kanji": "踊",
+    "onyomi": [
+      "!よう"
+    ],
+    "kunyomi": [
+      "おど"
+    ],
+    "meaning": "Dance",
+    "level": "N2"
+  },
+  {
+    "kanji": "賢",
+    "onyomi": [
+      "けん"
+    ],
+    "kunyomi": [
+      "!かしこ"
+    ],
+    "meaning": "Clever",
+    "level": "N2"
+  },
+  {
+    "kanji": "灯",
+    "onyomi": [
+      "とう"
+    ],
+    "kunyomi": [
+      "!あかり",
+      "!とも"
+    ],
+    "meaning": "Lamp",
+    "level": "N2"
+  },
+  {
+    "kanji": "咲",
+    "onyomi": [
+      "!しょう"
+    ],
+    "kunyomi": [
+      "さ"
+    ],
+    "meaning": "Blossom",
+    "level": "N2"
+  },
+  {
+    "kanji": "塗",
+    "onyomi": [
+      "と"
+    ],
+    "kunyomi": [
+      "!ぬ"
+    ],
+    "meaning": "Paint",
+    "level": "N2"
+  },
+  {
+    "kanji": "召",
+    "onyomi": [
+      "しょう"
+    ],
+    "kunyomi": [
+      "!め"
+    ],
+    "meaning": "Call, ^Eat",
+    "level": "N2"
+  },
+  {
+    "kanji": "挟",
+    "onyomi": [
+      "!きょう",
+      "!しょう"
+    ],
+    "kunyomi": [
+      "はさ"
+    ],
+    "meaning": "Between",
+    "level": "N2"
+  },
+  {
+    "kanji": "枯",
+    "onyomi": [
+      "こ"
+    ],
+    "kunyomi": [
+      "!か"
+    ],
+    "meaning": "Wither",
+    "level": "N2"
+  },
+  {
+    "kanji": "沸",
+    "onyomi": [
+      "ふつ"
+    ],
+    "kunyomi": [
+      "!わ"
+    ],
+    "meaning": "Boil",
+    "level": "N2"
+  },
+  {
+    "kanji": "濯",
+    "onyomi": [
+      "たく"
+    ],
+    "kunyomi": [
+      "!すす",
+      "!ゆす",
+      "!そそぐ"
+    ],
+    "meaning": "Wash",
+    "level": "N2"
+  },
+  {
+    "kanji": "燥",
+    "onyomi": [
+      "そう"
+    ],
+    "kunyomi": [
+      "!はしゃ"
+    ],
+    "meaning": "Dry Up",
+    "level": "N2"
+  },
+  {
+    "kanji": "瓶",
+    "onyomi": [
+      "びん"
+    ],
+    "kunyomi": [
+      "!かめ"
+    ],
+    "meaning": "Bottle",
+    "level": "N2"
+  },
+  {
+    "kanji": "耕",
+    "onyomi": [
+      "こう"
+    ],
+    "kunyomi": [
+      "!たがや"
+    ],
+    "meaning": "Plow",
+    "level": "N2"
+  },
+  {
+    "kanji": "肯",
+    "onyomi": [
+      "こう"
+    ],
+    "kunyomi": [
+      "!がえんじ"
+    ],
+    "meaning": "Agreement, ^Consent",
+    "level": "N2"
+  },
+  {
+    "kanji": "脂",
+    "onyomi": [
+      "し"
+    ],
+    "kunyomi": [
+      "!あぶら"
+    ],
+    "meaning": "Fat",
+    "level": "N2"
+  },
+  {
+    "kanji": "膚",
+    "onyomi": [
+      "ふ"
+    ],
+    "kunyomi": [
+      "!はだ"
+    ],
+    "meaning": "Skin",
+    "level": "N2"
+  },
+  {
+    "kanji": "軒",
+    "onyomi": [
+      "けん"
+    ],
+    "kunyomi": [
+      "!のき"
+    ],
+    "meaning": "House Counter, ^Eaves",
+    "level": "N2"
+  },
+  {
+    "kanji": "軟",
+    "onyomi": [
+      "なん"
+    ],
+    "kunyomi": [
+      "!やわ"
+    ],
+    "meaning": "Soft",
+    "level": "N2"
+  },
+  {
+    "kanji": "郊",
+    "onyomi": [
+      "こう"
+    ],
+    "kunyomi": [],
+    "meaning": "Suburbs",
+    "level": "N2"
+  },
+  {
+    "kanji": "隅",
+    "onyomi": [
+      "!ぐう"
+    ],
+    "kunyomi": [
+      "すみ"
+    ],
+    "meaning": "Corner",
+    "level": "N2"
+  },
+  {
+    "kanji": "隻",
+    "onyomi": [
+      "せき"
+    ],
+    "kunyomi": [],
+    "meaning": "Ship Counter",
+    "level": "N2"
+  }
+]

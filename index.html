@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#6d28d9">
+    <title>KanaMaster | Belajar Bahasa Jepang</title>
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="./manifest.json">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Noto+Sans+JP:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="glass-panel">
+            <div class="logo">
+                <span class="logo-icon">🎌</span>
+                <h1>KanaMaster</h1>
+            </div>
+            <div class="settings">
+                <select id="lang-select" class="lang-dropdown">
+                    <option value="id-ID">🇮🇩 ID</option>
+                    <option value="ja-JP">🇯🇵 JP</option>
+                </select>
+            </div>
+        </header>
+
+        <main id="main-content">
+            <!-- Menu Utama -->
+            <section id="menu-section" class="active-section">
+                <div class="hero-text">
+                    <h2>Kuasai Bahasa Jepang</h2>
+                    <p>Pilih mode belajar dan uji ingatanmu.</p>
+                </div>
+                <div class="menu-grid">
+                    <button class="menu-card" data-type="hiragana">
+                        <div class="card-icon">あ</div>
+                        <h3>Hiragana</h3>
+                        <p>Dasar 46 karakter</p>
+                    </button>
+                    <button class="menu-card" data-type="katakana">
+                        <div class="card-icon">ア</div>
+                        <h3>Katakana</h3>
+                        <p>Untuk kata serapan</p>
+                    </button>
+                    <button class="menu-card" data-type="kanji_n5">
+                        <div class="card-icon">日</div>
+                        <h3>Kanji N5</h3>
+                        <p>Dasar (~80)</p>
+                    </button>
+                    <button class="menu-card" data-type="kanji_n4">
+                        <div class="card-icon">答</div>
+                        <h3>Kanji N4</h3>
+                        <p>Menengah (~170)</p>
+                    </button>
+                    <button class="menu-card" data-type="kanji_n3">
+                        <div class="card-icon">感</div>
+                        <h3>Kanji N3</h3>
+                        <p>Lanjut (~370)</p>
+                    </button>
+                    <button class="menu-card" data-type="kanji_n2">
+                        <div class="card-icon">職</div>
+                        <h3>Kanji N2</h3>
+                        <p>Mahir (~370)</p>
+                    </button>
+                    <button class="menu-card" data-type="kanji_n1">
+                        <div class="card-icon">響</div>
+                        <h3>Kanji N1</h3>
+                        <p>Ahli (~1150)</p>
+                    </button>
+                    <button class="menu-card memory-btn" id="memory-btn" style="display: none;">
+                        <div class="card-icon">🧠</div>
+                        <h3>Daftar Memori</h3>
+                        <p>Ulangi yang salah</p>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Mode Quiz -->
+            <section id="quiz-section" class="hidden-section">
+                <div class="quiz-header">
+                    <button id="back-btn" class="icon-btn">⬅ Kembali</button>
+                    <div class="score-board">
+                        Skor: <span id="score-display">0</span> / <span id="total-display">0</span>
+                    </div>
+                </div>
+
+                <div class="quiz-card glass-panel">
+                    <div class="character-display" id="quiz-character">あ</div>
+
+                    <div class="audio-controls">
+                        <button id="listen-btn" class="action-btn secondary">
+                            🔊 Dengarkan
+                        </button>
+                    </div>
+
+                    <div class="quiz-options" id="quiz-options">
+                        <!-- Tombol pilihan ganda akan dimuat di sini -->
+                    </div>
+
+                    <div class="voice-input-container">
+                        <p class="or-divider">ATAU UCAPKAN</p>
+                        <button id="voice-btn" class="action-btn primary voice-pulse">
+                            🎤 Klik untuk Bicara
+                        </button>
+                        <p id="voice-status" class="status-text">Siap mendengarkan...</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Mode Memori -->
+            <section id="memory-section" class="hidden-section">
+                <div class="quiz-header">
+                    <button id="back-memory-btn" class="icon-btn">⬅ Kembali</button>
+                    <h2>Daftar Memori</h2>
+                </div>
+                <div class="memory-grid" id="memory-grid">
+                    <!-- Kartu memori akan dimuat di sini -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Script -->
+    <script src="./js/speech.js?v=5"></script>
+    <script src="./js/app.js?v=5"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./sw.js')
+                    .then(registration => console.log('SW Registered', registration))
+                    .catch(err => console.log('SW Registration failed', err));
+            });
+        }
+    </script>
+</body>
+
+</html>

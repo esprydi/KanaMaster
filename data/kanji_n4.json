@@ -1,0 +1,1827 @@
+[
+  {
+    "kanji": "力",
+    "onyomi": [
+      "りょく",
+      "りき"
+    ],
+    "kunyomi": [
+      "!ちから"
+    ],
+    "meaning": "Power, ^Strength",
+    "level": "N4"
+  },
+  {
+    "kanji": "口",
+    "onyomi": [
+      "こう",
+      "^く"
+    ],
+    "kunyomi": [
+      "!くち"
+    ],
+    "meaning": "Mouth",
+    "level": "N4"
+  },
+  {
+    "kanji": "工",
+    "onyomi": [
+      "こう",
+      "^く"
+    ],
+    "kunyomi": [],
+    "meaning": "Construction, ^Industry",
+    "level": "N4"
+  },
+  {
+    "kanji": "夕",
+    "onyomi": [
+      "!せき"
+    ],
+    "kunyomi": [
+      "ゆう"
+    ],
+    "meaning": "Evening",
+    "level": "N4"
+  },
+  {
+    "kanji": "手",
+    "onyomi": [
+      "!しゅ"
+    ],
+    "kunyomi": [
+      "て"
+    ],
+    "meaning": "Hand",
+    "level": "N4"
+  },
+  {
+    "kanji": "文",
+    "onyomi": [
+      "ぶん",
+      "もん"
+    ],
+    "kunyomi": [],
+    "meaning": "Writing, ^Sentence",
+    "level": "N4"
+  },
+  {
+    "kanji": "犬",
+    "onyomi": [
+      "!けん"
+    ],
+    "kunyomi": [
+      "いぬ"
+    ],
+    "meaning": "Dog",
+    "level": "N4"
+  },
+  {
+    "kanji": "正",
+    "onyomi": [
+      "せい",
+      "しょう"
+    ],
+    "kunyomi": [
+      "!ただ",
+      "!まさ"
+    ],
+    "meaning": "Correct",
+    "level": "N4"
+  },
+  {
+    "kanji": "田",
+    "onyomi": [
+      "!でん"
+    ],
+    "kunyomi": [
+      "た"
+    ],
+    "meaning": "Rice Paddy, ^Rice Field, ^Field",
+    "level": "N4"
+  },
+  {
+    "kanji": "目",
+    "onyomi": [
+      "!もく"
+    ],
+    "kunyomi": [
+      "め"
+    ],
+    "meaning": "Eye",
+    "level": "N4"
+  },
+  {
+    "kanji": "立",
+    "onyomi": [
+      "りつ",
+      "りゅう"
+    ],
+    "kunyomi": [
+      "!た"
+    ],
+    "meaning": "Stand",
+    "level": "N4"
+  },
+  {
+    "kanji": "元",
+    "onyomi": [
+      "げん",
+      "がん"
+    ],
+    "kunyomi": [
+      "!もと"
+    ],
+    "meaning": "Origin",
+    "level": "N4"
+  },
+  {
+    "kanji": "公",
+    "onyomi": [
+      "こう"
+    ],
+    "kunyomi": [],
+    "meaning": "Public",
+    "level": "N4"
+  },
+  {
+    "kanji": "切",
+    "onyomi": [
+      "せつ"
+    ],
+    "kunyomi": [
+      "!き"
+    ],
+    "meaning": "Cut",
+    "level": "N4"
+  },
+  {
+    "kanji": "少",
+    "onyomi": [
+      "しょう"
+    ],
+    "kunyomi": [
+      "!すこ"
+    ],
+    "meaning": "Few, ^A Little",
+    "level": "N4"
+  },
+  {
+    "kanji": "心",
+    "onyomi": [
+      "しん"
+    ],
+    "kunyomi": [
+      "!こころ"
+    ],
+    "meaning": "Heart",
+    "level": "N4"
+  },
+  {
+    "kanji": "方",
+    "onyomi": [
+      "ほう"
+    ],
+    "kunyomi": [
+      "!かた"
+    ],
+    "meaning": "Direction, ^Way",
+    "level": "N4"
+  },
+  {
+    "kanji": "牛",
+    "onyomi": [
+      "ぎゅう"
+    ],
+    "kunyomi": [
+      "!うし"
+    ],
+    "meaning": "Cow",
+    "level": "N4"
+  },
+  {
+    "kanji": "止",
+    "onyomi": [
+      "し"
+    ],
+    "kunyomi": [
+      "!と",
+      "!や"
+    ],
+    "meaning": "Stop",
+    "level": "N4"
+  },
+  {
+    "kanji": "兄",
+    "onyomi": [
+      "きょう"
+    ],
+    "kunyomi": [
+      "!あに"
+    ],
+    "meaning": "Older Brother, ^Big Brother, ^Elder Brother",
+    "level": "N4"
+  },
+  {
+    "kanji": "冬",
+    "onyomi": [
+      "!とう"
+    ],
+    "kunyomi": [
+      "ふゆ"
+    ],
+    "meaning": "Winter",
+    "level": "N4"
+  },
+  {
+    "kanji": "古",
+    "onyomi": [
+      "こ"
+    ],
+    "kunyomi": [
+      "!ふる"
+    ],
+    "meaning": "Old",
+    "level": "N4"
+  },
+  {
+    "kanji": "台",
+    "onyomi": [
+      "だい",
+      "^たい"
+    ],
+    "kunyomi": [],
+    "meaning": "Machine",
+    "level": "N4"
+  },
+  {
+    "kanji": "広",
+    "onyomi": [
+      "!こう"
+    ],
+    "kunyomi": [
+      "ひろ"
+    ],
+    "meaning": "Wide",
+    "level": "N4"
+  },
+  {
+    "kanji": "用",
+    "onyomi": [
+      "よう"
+    ],
+    "kunyomi": [
+      "!もち"
+    ],
+    "meaning": "Task, ^Use",
+    "level": "N4"
+  },
+  {
+    "kanji": "世",
+    "onyomi": [
+      "せ",
+      "せい"
+    ],
+    "kunyomi": [
+      "!よ"
+    ],
+    "meaning": "World, ^Generation",
+    "level": "N4"
+  },
+  {
+    "kanji": "主",
+    "onyomi": [
+      "しゅ"
+    ],
+    "kunyomi": [
+      "!おも",
+      "!ぬし"
+    ],
+    "meaning": "Master, ^Main",
+    "level": "N4"
+  },
+  {
+    "kanji": "代",
+    "onyomi": [
+      "だい"
+    ],
+    "kunyomi": [
+      "!か",
+      "!かわ",
+      "!しろ"
+    ],
+    "meaning": "Substitute, ^Replace, ^Period, ^Age",
+    "level": "N4"
+  },
+  {
+    "kanji": "写",
+    "onyomi": [
+      "しゃ"
+    ],
+    "kunyomi": [
+      "!うつ"
+    ],
+    "meaning": "Copy",
+    "level": "N4"
+  },
+  {
+    "kanji": "去",
+    "onyomi": [
+      "きょ",
+      "こ"
+    ],
+    "kunyomi": [
+      "!さ"
+    ],
+    "meaning": "Past",
+    "level": "N4"
+  },
+  {
+    "kanji": "字",
+    "onyomi": [
+      "じ"
+    ],
+    "kunyomi": [],
+    "meaning": "Letter, ^Character, ^Symbol",
+    "level": "N4"
+  },
+  {
+    "kanji": "早",
+    "onyomi": [
+      "そう"
+    ],
+    "kunyomi": [
+      "!はや",
+      "!さ"
+    ],
+    "meaning": "Early, ^Fast, ^Quick",
+    "level": "N4"
+  },
+  {
+    "kanji": "町",
+    "onyomi": [
+      "ちょう"
+    ],
+    "kunyomi": [
+      "!まち"
+    ],
+    "meaning": "Town",
+    "level": "N4"
+  },
+  {
+    "kanji": "花",
+    "onyomi": [
+      "!か",
+      "!け"
+    ],
+    "kunyomi": [
+      "はな"
+    ],
+    "meaning": "Flower",
+    "level": "N4"
+  },
+  {
+    "kanji": "赤",
+    "onyomi": [
+      "!せき"
+    ],
+    "kunyomi": [
+      "あか"
+    ],
+    "meaning": "Red",
+    "level": "N4"
+  },
+  {
+    "kanji": "足",
+    "onyomi": [
+      "そく"
+    ],
+    "kunyomi": [
+      "!あし",
+      "!た"
+    ],
+    "meaning": "Foot, ^Leg, ^Sufficient",
+    "level": "N4"
+  },
+  {
+    "kanji": "不",
+    "onyomi": [
+      "ふ"
+    ],
+    "kunyomi": [],
+    "meaning": "Not",
+    "level": "N4"
+  },
+  {
+    "kanji": "仕",
+    "onyomi": [
+      "し"
+    ],
+    "kunyomi": [
+      "!つか"
+    ],
+    "meaning": "Doing, ^Do",
+    "level": "N4"
+  },
+  {
+    "kanji": "会",
+    "onyomi": [
+      "かい"
+    ],
+    "kunyomi": [
+      "!あ"
+    ],
+    "meaning": "Meet",
+    "level": "N4"
+  },
+  {
+    "kanji": "同",
+    "onyomi": [
+      "どう"
+    ],
+    "kunyomi": [
+      "!おな"
+    ],
+    "meaning": "Same",
+    "level": "N4"
+  },
+  {
+    "kanji": "多",
+    "onyomi": [
+      "た"
+    ],
+    "kunyomi": [
+      "!おお"
+    ],
+    "meaning": "Many, ^Much, ^Lots Of",
+    "level": "N4"
+  },
+  {
+    "kanji": "考",
+    "onyomi": [
+      "こう"
+    ],
+    "kunyomi": [
+      "!かんが"
+    ],
+    "meaning": "Think, ^Consider",
+    "level": "N4"
+  },
+  {
+    "kanji": "肉",
+    "onyomi": [
+      "にく"
+    ],
+    "kunyomi": [],
+    "meaning": "Meat",
+    "level": "N4"
+  },
+  {
+    "kanji": "自",
+    "onyomi": [
+      "じ",
+      "し"
+    ],
+    "kunyomi": [],
+    "meaning": "Self",
+    "level": "N4"
+  },
+  {
+    "kanji": "色",
+    "onyomi": [
+      "!しき",
+      "!しょく"
+    ],
+    "kunyomi": [
+      "いろ"
+    ],
+    "meaning": "Color",
+    "level": "N4"
+  },
+  {
+    "kanji": "体",
+    "onyomi": [
+      "たい"
+    ],
+    "kunyomi": [
+      "!からだ"
+    ],
+    "meaning": "Body",
+    "level": "N4"
+  },
+  {
+    "kanji": "作",
+    "onyomi": [
+      "さく",
+      "さ"
+    ],
+    "kunyomi": [
+      "!つく"
+    ],
+    "meaning": "Make",
+    "level": "N4"
+  },
+  {
+    "kanji": "図",
+    "onyomi": [
+      "ず",
+      "と"
+    ],
+    "kunyomi": [
+      "!え",
+      "!はか"
+    ],
+    "meaning": "Diagram",
+    "level": "N4"
+  },
+  {
+    "kanji": "売",
+    "onyomi": [
+      "ばい"
+    ],
+    "kunyomi": [
+      "!う"
+    ],
+    "meaning": "Sell",
+    "level": "N4"
+  },
+  {
+    "kanji": "弟",
+    "onyomi": [
+      "だい",
+      "で",
+      "^てい"
+    ],
+    "kunyomi": [
+      "!おとうと"
+    ],
+    "meaning": "Younger Brother, ^Little Brother",
+    "level": "N4"
+  },
+  {
+    "kanji": "社",
+    "onyomi": [
+      "しゃ"
+    ],
+    "kunyomi": [
+      "!やしろ"
+    ],
+    "meaning": "Company",
+    "level": "N4"
+  },
+  {
+    "kanji": "言",
+    "onyomi": [
+      "げん",
+      "^ごん"
+    ],
+    "kunyomi": [
+      "!い",
+      "!こと"
+    ],
+    "meaning": "Say",
+    "level": "N4"
+  },
+  {
+    "kanji": "走",
+    "onyomi": [
+      "そう"
+    ],
+    "kunyomi": [
+      "!はし"
+    ],
+    "meaning": "Run",
+    "level": "N4"
+  },
+  {
+    "kanji": "近",
+    "onyomi": [
+      "きん",
+      "^こん"
+    ],
+    "kunyomi": [
+      "!ちか"
+    ],
+    "meaning": "Near, ^Close",
+    "level": "N4"
+  },
+  {
+    "kanji": "空",
+    "onyomi": [
+      "くう"
+    ],
+    "kunyomi": [
+      "!そら",
+      "!あ",
+      "!から",
+      "!す"
+    ],
+    "meaning": "Sky",
+    "level": "N4"
+  },
+  {
+    "kanji": "青",
+    "onyomi": [
+      "せい",
+      "しょう"
+    ],
+    "kunyomi": [
+      "!あお"
+    ],
+    "meaning": "Blue",
+    "level": "N4"
+  },
+  {
+    "kanji": "音",
+    "onyomi": [
+      "おん"
+    ],
+    "kunyomi": [
+      "!おと",
+      "!ね"
+    ],
+    "meaning": "Sound",
+    "level": "N4"
+  },
+  {
+    "kanji": "地",
+    "onyomi": [
+      "ち",
+      "^じ"
+    ],
+    "kunyomi": [],
+    "meaning": "Earth, ^Ground",
+    "level": "N4"
+  },
+  {
+    "kanji": "安",
+    "onyomi": [
+      "あん"
+    ],
+    "kunyomi": [
+      "!やす"
+    ],
+    "meaning": "Relax, ^Cheap",
+    "level": "N4"
+  },
+  {
+    "kanji": "有",
+    "onyomi": [
+      "ゆう",
+      "^う"
+    ],
+    "kunyomi": [
+      "!あ"
+    ],
+    "meaning": "Have",
+    "level": "N4"
+  },
+  {
+    "kanji": "死",
+    "onyomi": [
+      "し"
+    ],
+    "kunyomi": [
+      "!し"
+    ],
+    "meaning": "Death",
+    "level": "N4"
+  },
+  {
+    "kanji": "京",
+    "onyomi": [
+      "きょう"
+    ],
+    "kunyomi": [
+      "!みやこ"
+    ],
+    "meaning": "Capital",
+    "level": "N4"
+  },
+  {
+    "kanji": "夜",
+    "onyomi": [
+      "や"
+    ],
+    "kunyomi": [
+      "!よ",
+      "!よる"
+    ],
+    "meaning": "Night, ^Evening",
+    "level": "N4"
+  },
+  {
+    "kanji": "妹",
+    "onyomi": [
+      "まい"
+    ],
+    "kunyomi": [
+      "!いもうと"
+    ],
+    "meaning": "Younger Sister, ^Little Sister",
+    "level": "N4"
+  },
+  {
+    "kanji": "姉",
+    "onyomi": [
+      "し"
+    ],
+    "kunyomi": [
+      "!お",
+      "!あね",
+      "!ねえ"
+    ],
+    "meaning": "Older Sister, ^Big Sister, ^Elder Sister",
+    "level": "N4"
+  },
+  {
+    "kanji": "店",
+    "onyomi": [
+      "てん"
+    ],
+    "kunyomi": [
+      "!みせ"
+    ],
+    "meaning": "Shop, ^Store",
+    "level": "N4"
+  },
+  {
+    "kanji": "明",
+    "onyomi": [
+      "めい"
+    ],
+    "kunyomi": [
+      "!あ",
+      "!あか",
+      "!あき"
+    ],
+    "meaning": "Bright",
+    "level": "N4"
+  },
+  {
+    "kanji": "歩",
+    "onyomi": [
+      "ほ"
+    ],
+    "kunyomi": [
+      "!ある",
+      "!あゆ"
+    ],
+    "meaning": "Walk",
+    "level": "N4"
+  },
+  {
+    "kanji": "画",
+    "onyomi": [
+      "が",
+      "かく"
+    ],
+    "kunyomi": [],
+    "meaning": "Drawing, ^Picture, ^Painting",
+    "level": "N4"
+  },
+  {
+    "kanji": "知",
+    "onyomi": [
+      "ち"
+    ],
+    "kunyomi": [
+      "!し"
+    ],
+    "meaning": "Know",
+    "level": "N4"
+  },
+  {
+    "kanji": "室",
+    "onyomi": [
+      "しつ"
+    ],
+    "kunyomi": [],
+    "meaning": "Room",
+    "level": "N4"
+  },
+  {
+    "kanji": "思",
+    "onyomi": [
+      "し"
+    ],
+    "kunyomi": [
+      "!おも"
+    ],
+    "meaning": "Think, ^Thought",
+    "level": "N4"
+  },
+  {
+    "kanji": "海",
+    "onyomi": [
+      "かい"
+    ],
+    "kunyomi": [
+      "!うみ"
+    ],
+    "meaning": "Sea, ^Ocean",
+    "level": "N4"
+  },
+  {
+    "kanji": "茶",
+    "onyomi": [
+      "ちゃ",
+      "さ"
+    ],
+    "kunyomi": [],
+    "meaning": "Tea",
+    "level": "N4"
+  },
+  {
+    "kanji": "以",
+    "onyomi": [
+      "い"
+    ],
+    "kunyomi": [],
+    "meaning": "From, ^Since, ^Compared With, ^With, ^By Means Of",
+    "level": "N4"
+  },
+  {
+    "kanji": "夏",
+    "onyomi": [
+      "!げ",
+      "!か",
+      "!が"
+    ],
+    "kunyomi": [
+      "なつ"
+    ],
+    "meaning": "Summer",
+    "level": "N4"
+  },
+  {
+    "kanji": "家",
+    "onyomi": [
+      "か",
+      "^け"
+    ],
+    "kunyomi": [
+      "!いえ",
+      "!や",
+      "!うち"
+    ],
+    "meaning": "House, ^Home",
+    "level": "N4"
+  },
+  {
+    "kanji": "紙",
+    "onyomi": [
+      "!し"
+    ],
+    "kunyomi": [
+      "かみ"
+    ],
+    "meaning": "Paper",
+    "level": "N4"
+  },
+  {
+    "kanji": "通",
+    "onyomi": [
+      "つう"
+    ],
+    "kunyomi": [
+      "!とお",
+      "!かよ"
+    ],
+    "meaning": "Pass Through",
+    "level": "N4"
+  },
+  {
+    "kanji": "強",
+    "onyomi": [
+      "きょう"
+    ],
+    "kunyomi": [
+      "!つよ"
+    ],
+    "meaning": "Strong, ^Strength",
+    "level": "N4"
+  },
+  {
+    "kanji": "教",
+    "onyomi": [
+      "きょう"
+    ],
+    "kunyomi": [
+      "!おし",
+      "!おそ"
+    ],
+    "meaning": "Teach",
+    "level": "N4"
+  },
+  {
+    "kanji": "理",
+    "onyomi": [
+      "り"
+    ],
+    "kunyomi": [
+      "!ことわり"
+    ],
+    "meaning": "Reason",
+    "level": "N4"
+  },
+  {
+    "kanji": "週",
+    "onyomi": [
+      "しゅう"
+    ],
+    "kunyomi": [],
+    "meaning": "Week",
+    "level": "N4"
+  },
+  {
+    "kanji": "魚",
+    "onyomi": [
+      "ぎょ"
+    ],
+    "kunyomi": [
+      "!さかな"
+    ],
+    "meaning": "Fish",
+    "level": "N4"
+  },
+  {
+    "kanji": "鳥",
+    "onyomi": [
+      "ちょう"
+    ],
+    "kunyomi": [
+      "!とり"
+    ],
+    "meaning": "Bird",
+    "level": "N4"
+  },
+  {
+    "kanji": "黒",
+    "onyomi": [
+      "こく"
+    ],
+    "kunyomi": [
+      "!くろ"
+    ],
+    "meaning": "Black",
+    "level": "N4"
+  },
+  {
+    "kanji": "住",
+    "onyomi": [
+      "じゅう"
+    ],
+    "kunyomi": [
+      "!す"
+    ],
+    "meaning": "Dwelling, ^Reside, ^Dwell",
+    "level": "N4"
+  },
+  {
+    "kanji": "医",
+    "onyomi": [
+      "い"
+    ],
+    "kunyomi": [],
+    "meaning": "Medicine",
+    "level": "N4"
+  },
+  {
+    "kanji": "究",
+    "onyomi": [
+      "きゅう"
+    ],
+    "kunyomi": [
+      "!きわ"
+    ],
+    "meaning": "Research",
+    "level": "N4"
+  },
+  {
+    "kanji": "者",
+    "onyomi": [
+      "しゃ"
+    ],
+    "kunyomi": [
+      "!もの"
+    ],
+    "meaning": "Someone, ^Somebody",
+    "level": "N4"
+  },
+  {
+    "kanji": "研",
+    "onyomi": [
+      "けん"
+    ],
+    "kunyomi": [
+      "!と"
+    ],
+    "meaning": "Sharpen",
+    "level": "N4"
+  },
+  {
+    "kanji": "場",
+    "onyomi": [
+      "じょう"
+    ],
+    "kunyomi": [
+      "!ば"
+    ],
+    "meaning": "Location, ^Place",
+    "level": "N4"
+  },
+  {
+    "kanji": "朝",
+    "onyomi": [
+      "!ちょう"
+    ],
+    "kunyomi": [
+      "あさ"
+    ],
+    "meaning": "Morning",
+    "level": "N4"
+  },
+  {
+    "kanji": "答",
+    "onyomi": [
+      "!とう"
+    ],
+    "kunyomi": [
+      "こた"
+    ],
+    "meaning": "Answer, ^Response, ^Reply",
+    "level": "N4"
+  },
+  {
+    "kanji": "買",
+    "onyomi": [
+      "!ばい"
+    ],
+    "kunyomi": [
+      "か"
+    ],
+    "meaning": "Buy",
+    "level": "N4"
+  },
+  {
+    "kanji": "道",
+    "onyomi": [
+      "どう"
+    ],
+    "kunyomi": [
+      "!みち"
+    ],
+    "meaning": "Road, ^Street, ^Path, ^Way",
+    "level": "N4"
+  },
+  {
+    "kanji": "楽",
+    "onyomi": [
+      "らく",
+      "がく"
+    ],
+    "kunyomi": [
+      "!たの"
+    ],
+    "meaning": "Comfort, ^Ease, ^Pleasure",
+    "level": "N4"
+  },
+  {
+    "kanji": "事",
+    "onyomi": [
+      "じ"
+    ],
+    "kunyomi": [
+      "!こと",
+      "!つか"
+    ],
+    "meaning": "Action, ^Matter, ^Thing",
+    "level": "N4"
+  },
+  {
+    "kanji": "使",
+    "onyomi": [
+      "し"
+    ],
+    "kunyomi": [
+      "!つか"
+    ],
+    "meaning": "Use",
+    "level": "N4"
+  },
+  {
+    "kanji": "始",
+    "onyomi": [
+      "し"
+    ],
+    "kunyomi": [
+      "!はじ"
+    ],
+    "meaning": "Begin, ^Start",
+    "level": "N4"
+  },
+  {
+    "kanji": "服",
+    "onyomi": [
+      "ふく"
+    ],
+    "kunyomi": [],
+    "meaning": "Clothes, ^Clothing",
+    "level": "N4"
+  },
+  {
+    "kanji": "物",
+    "onyomi": [
+      "ぶつ",
+      "^もつ"
+    ],
+    "kunyomi": [
+      "!もの"
+    ],
+    "meaning": "Thing",
+    "level": "N4"
+  },
+  {
+    "kanji": "屋",
+    "onyomi": [
+      "!おく"
+    ],
+    "kunyomi": [
+      "や"
+    ],
+    "meaning": "Roof, ^Shop, ^Store",
+    "level": "N4"
+  },
+  {
+    "kanji": "度",
+    "onyomi": [
+      "ど",
+      "たく"
+    ],
+    "kunyomi": [
+      "!たび"
+    ],
+    "meaning": "Degrees, ^Occurrence",
+    "level": "N4"
+  },
+  {
+    "kanji": "待",
+    "onyomi": [
+      "たい"
+    ],
+    "kunyomi": [
+      "!ま"
+    ],
+    "meaning": "Wait",
+    "level": "N4"
+  },
+  {
+    "kanji": "持",
+    "onyomi": [
+      "じ"
+    ],
+    "kunyomi": [
+      "!も"
+    ],
+    "meaning": "Hold",
+    "level": "N4"
+  },
+  {
+    "kanji": "界",
+    "onyomi": [
+      "かい"
+    ],
+    "kunyomi": [],
+    "meaning": "World",
+    "level": "N4"
+  },
+  {
+    "kanji": "発",
+    "onyomi": [
+      "はつ"
+    ],
+    "kunyomi": [],
+    "meaning": "Departure",
+    "level": "N4"
+  },
+  {
+    "kanji": "送",
+    "onyomi": [
+      "そう"
+    ],
+    "kunyomi": [
+      "!おく"
+    ],
+    "meaning": "Send",
+    "level": "N4"
+  },
+  {
+    "kanji": "重",
+    "onyomi": [
+      "じゅう",
+      "^ちょう"
+    ],
+    "kunyomi": [
+      "!おも",
+      "!かさ",
+      "!え"
+    ],
+    "meaning": "Heavy",
+    "level": "N4"
+  },
+  {
+    "kanji": "起",
+    "onyomi": [
+      "!き"
+    ],
+    "kunyomi": [
+      "お"
+    ],
+    "meaning": "Wake Up",
+    "level": "N4"
+  },
+  {
+    "kanji": "院",
+    "onyomi": [
+      "いん"
+    ],
+    "kunyomi": [],
+    "meaning": "Institution",
+    "level": "N4"
+  },
+  {
+    "kanji": "終",
+    "onyomi": [
+      "しゅう"
+    ],
+    "kunyomi": [
+      "!おわ",
+      "!お"
+    ],
+    "meaning": "End, ^Finish",
+    "level": "N4"
+  },
+  {
+    "kanji": "習",
+    "onyomi": [
+      "しゅう"
+    ],
+    "kunyomi": [
+      "!なら"
+    ],
+    "meaning": "Learn",
+    "level": "N4"
+  },
+  {
+    "kanji": "転",
+    "onyomi": [
+      "てん"
+    ],
+    "kunyomi": [
+      "!ころ"
+    ],
+    "meaning": "Revolve",
+    "level": "N4"
+  },
+  {
+    "kanji": "運",
+    "onyomi": [
+      "うん"
+    ],
+    "kunyomi": [
+      "!はこ"
+    ],
+    "meaning": "Carry, ^Luck",
+    "level": "N4"
+  },
+  {
+    "kanji": "開",
+    "onyomi": [
+      "かい"
+    ],
+    "kunyomi": [
+      "!あ",
+      "!ひら"
+    ],
+    "meaning": "Open",
+    "level": "N4"
+  },
+  {
+    "kanji": "集",
+    "onyomi": [
+      "しゅう"
+    ],
+    "kunyomi": [
+      "!あつ"
+    ],
+    "meaning": "Collect, ^Gather",
+    "level": "N4"
+  },
+  {
+    "kanji": "飲",
+    "onyomi": [
+      "!いん"
+    ],
+    "kunyomi": [
+      "の"
+    ],
+    "meaning": "Drink",
+    "level": "N4"
+  },
+  {
+    "kanji": "業",
+    "onyomi": [
+      "ぎょう"
+    ],
+    "kunyomi": [],
+    "meaning": "Business",
+    "level": "N4"
+  },
+  {
+    "kanji": "漢",
+    "onyomi": [
+      "かん"
+    ],
+    "kunyomi": [],
+    "meaning": "Chinese, ^China",
+    "level": "N4"
+  },
+  {
+    "kanji": "歌",
+    "onyomi": [
+      "か"
+    ],
+    "kunyomi": [
+      "!うた"
+    ],
+    "meaning": "Song, ^Sing",
+    "level": "N4"
+  },
+  {
+    "kanji": "親",
+    "onyomi": [
+      "しん"
+    ],
+    "kunyomi": [
+      "!おや",
+      "!した"
+    ],
+    "meaning": "Parent",
+    "level": "N4"
+  },
+  {
+    "kanji": "病",
+    "onyomi": [
+      "びょう"
+    ],
+    "kunyomi": [
+      "!や",
+      "!やまい"
+    ],
+    "meaning": "Sick, ^Sickness, ^Ill, ^Illness",
+    "level": "N4"
+  },
+  {
+    "kanji": "別",
+    "onyomi": [
+      "べつ"
+    ],
+    "kunyomi": [
+      "!わか"
+    ],
+    "meaning": "Separate",
+    "level": "N4"
+  },
+  {
+    "kanji": "注",
+    "onyomi": [
+      "ちゅう"
+    ],
+    "kunyomi": [
+      "!そそ",
+      "!さ",
+      "!つ"
+    ],
+    "meaning": "Pour",
+    "level": "N4"
+  },
+  {
+    "kanji": "洋",
+    "onyomi": [
+      "よう"
+    ],
+    "kunyomi": [],
+    "meaning": "Western Style, ^Ocean",
+    "level": "N4"
+  },
+  {
+    "kanji": "特",
+    "onyomi": [
+      "とく"
+    ],
+    "kunyomi": [],
+    "meaning": "Special",
+    "level": "N4"
+  },
+  {
+    "kanji": "意",
+    "onyomi": [
+      "い"
+    ],
+    "kunyomi": [],
+    "meaning": "Idea",
+    "level": "N4"
+  },
+  {
+    "kanji": "味",
+    "onyomi": [
+      "み"
+    ],
+    "kunyomi": [
+      "!あじ"
+    ],
+    "meaning": "Flavor, ^Taste",
+    "level": "N4"
+  },
+  {
+    "kanji": "勉",
+    "onyomi": [
+      "べん"
+    ],
+    "kunyomi": [],
+    "meaning": "Exertion",
+    "level": "N4"
+  },
+  {
+    "kanji": "旅",
+    "onyomi": [
+      "りょ"
+    ],
+    "kunyomi": [
+      "!たび"
+    ],
+    "meaning": "Trip, ^Travel",
+    "level": "N4"
+  },
+  {
+    "kanji": "員",
+    "onyomi": [
+      "いん"
+    ],
+    "kunyomi": [],
+    "meaning": "Member",
+    "level": "N4"
+  },
+  {
+    "kanji": "動",
+    "onyomi": [
+      "どう"
+    ],
+    "kunyomi": [
+      "!うご"
+    ],
+    "meaning": "Move",
+    "level": "N4"
+  },
+  {
+    "kanji": "悪",
+    "onyomi": [
+      "あく",
+      "^お"
+    ],
+    "kunyomi": [
+      "!わる"
+    ],
+    "meaning": "Bad, ^Evil",
+    "level": "N4"
+  },
+  {
+    "kanji": "族",
+    "onyomi": [
+      "ぞく"
+    ],
+    "kunyomi": [],
+    "meaning": "Tribe, ^Family",
+    "level": "N4"
+  },
+  {
+    "kanji": "着",
+    "onyomi": [
+      "ちゃく"
+    ],
+    "kunyomi": [
+      "!き",
+      "!つ"
+    ],
+    "meaning": "Wear, ^Arrive",
+    "level": "N4"
+  },
+  {
+    "kanji": "野",
+    "onyomi": [
+      "や"
+    ],
+    "kunyomi": [
+      "!の"
+    ],
+    "meaning": "Field",
+    "level": "N4"
+  },
+  {
+    "kanji": "風",
+    "onyomi": [
+      "ふう",
+      "ふ"
+    ],
+    "kunyomi": [
+      "!かぜ"
+    ],
+    "meaning": "Wind, ^Style",
+    "level": "N4"
+  },
+  {
+    "kanji": "新",
+    "onyomi": [
+      "しん"
+    ],
+    "kunyomi": [
+      "!あたら",
+      "!あら",
+      "!にい"
+    ],
+    "meaning": "New",
+    "level": "N4"
+  },
+  {
+    "kanji": "問",
+    "onyomi": [
+      "もん"
+    ],
+    "kunyomi": [
+      "!と",
+      "!とん"
+    ],
+    "meaning": "Problem",
+    "level": "N4"
+  },
+  {
+    "kanji": "銀",
+    "onyomi": [
+      "ぎん"
+    ],
+    "kunyomi": [],
+    "meaning": "Silver",
+    "level": "N4"
+  },
+  {
+    "kanji": "題",
+    "onyomi": [
+      "だい"
+    ],
+    "kunyomi": [],
+    "meaning": "Topic",
+    "level": "N4"
+  },
+  {
+    "kanji": "館",
+    "onyomi": [
+      "かん"
+    ],
+    "kunyomi": [],
+    "meaning": "Public Building",
+    "level": "N4"
+  },
+  {
+    "kanji": "駅",
+    "onyomi": [
+      "えき"
+    ],
+    "kunyomi": [],
+    "meaning": "Station, ^Train Station",
+    "level": "N4"
+  },
+  {
+    "kanji": "料",
+    "onyomi": [
+      "りょう"
+    ],
+    "kunyomi": [],
+    "meaning": "Fee, ^Material",
+    "level": "N4"
+  },
+  {
+    "kanji": "映",
+    "onyomi": [
+      "えい"
+    ],
+    "kunyomi": [
+      "!うつ",
+      "!は"
+    ],
+    "meaning": "Reflect, ^Reflection",
+    "level": "N4"
+  },
+  {
+    "kanji": "私",
+    "onyomi": [
+      "し"
+    ],
+    "kunyomi": [
+      "!わたし"
+    ],
+    "meaning": "I, ^Private",
+    "level": "N4"
+  },
+  {
+    "kanji": "帰",
+    "onyomi": [
+      "!き"
+    ],
+    "kunyomi": [
+      "かえ"
+    ],
+    "meaning": "Return, ^Return Home",
+    "level": "N4"
+  },
+  {
+    "kanji": "春",
+    "onyomi": [
+      "!しゅん"
+    ],
+    "kunyomi": [
+      "はる"
+    ],
+    "meaning": "Spring",
+    "level": "N4"
+  },
+  {
+    "kanji": "昼",
+    "onyomi": [
+      "!ちゅう"
+    ],
+    "kunyomi": [
+      "ひる"
+    ],
+    "meaning": "Noon",
+    "level": "N4"
+  },
+  {
+    "kanji": "秋",
+    "onyomi": [],
+    "kunyomi": [
+      "あき"
+    ],
+    "meaning": "Autumn, ^Fall",
+    "level": "N4"
+  },
+  {
+    "kanji": "計",
+    "onyomi": [
+      "けい"
+    ],
+    "kunyomi": [
+      "!はか"
+    ],
+    "meaning": "Measure, ^Measurement",
+    "level": "N4"
+  },
+  {
+    "kanji": "建",
+    "onyomi": [
+      "けん"
+    ],
+    "kunyomi": [
+      "!た"
+    ],
+    "meaning": "Build, ^Construct",
+    "level": "N4"
+  },
+  {
+    "kanji": "英",
+    "onyomi": [
+      "えい"
+    ],
+    "kunyomi": [],
+    "meaning": "England, ^English",
+    "level": "N4"
+  },
+  {
+    "kanji": "飯",
+    "onyomi": [
+      "はん"
+    ],
+    "kunyomi": [
+      "!めし"
+    ],
+    "meaning": "Meal, ^Food",
+    "level": "N4"
+  },
+  {
+    "kanji": "曜",
+    "onyomi": [
+      "よう"
+    ],
+    "kunyomi": [],
+    "meaning": "Weekday, ^Day Of The Week",
+    "level": "N4"
+  },
+  {
+    "kanji": "品",
+    "onyomi": [
+      "ひん"
+    ],
+    "kunyomi": [
+      "!しな"
+    ],
+    "meaning": "Product, ^Article, ^Goods, ^Products",
+    "level": "N4"
+  },
+  {
+    "kanji": "急",
+    "onyomi": [
+      "きゅう"
+    ],
+    "kunyomi": [
+      "!いそ"
+    ],
+    "meaning": "Hurry",
+    "level": "N4"
+  },
+  {
+    "kanji": "真",
+    "onyomi": [
+      "しん"
+    ],
+    "kunyomi": [
+      "!ま"
+    ],
+    "meaning": "Reality",
+    "level": "N4"
+  },
+  {
+    "kanji": "堂",
+    "onyomi": [
+      "どう"
+    ],
+    "kunyomi": [],
+    "meaning": "Hall, ^Public Chamber",
+    "level": "N4"
+  },
+  {
+    "kanji": "試",
+    "onyomi": [
+      "し"
+    ],
+    "kunyomi": [
+      "!こころ",
+      "!ため"
+    ],
+    "meaning": "Try, ^Attempt",
+    "level": "N4"
+  },
+  {
+    "kanji": "借",
+    "onyomi": [
+      "しゃく"
+    ],
+    "kunyomi": [
+      "!か"
+    ],
+    "meaning": "Borrow",
+    "level": "N4"
+  },
+  {
+    "kanji": "験",
+    "onyomi": [
+      "けん"
+    ],
+    "kunyomi": [
+      "!ため",
+      "!ためし"
+    ],
+    "meaning": "Test",
+    "level": "N4"
+  },
+  {
+    "kanji": "質",
+    "onyomi": [
+      "しつ",
+      "^しち"
+    ],
+    "kunyomi": [],
+    "meaning": "Quality",
+    "level": "N4"
+  },
+  {
+    "kanji": "貸",
+    "onyomi": [
+      "!たい"
+    ],
+    "kunyomi": [
+      "か"
+    ],
+    "meaning": "Lend",
+    "level": "N4"
+  }
+]

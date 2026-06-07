@@ -1,0 +1,12 @@
+[
+  {"kanji": "日", "onyomi": ["nichi", "jitsu"], "kunyomi": ["hi", "ka"], "meaning": "day, sun", "level": "N5"},
+  {"kanji": "一", "onyomi": ["ichi", "itsu"], "kunyomi": ["hito"], "meaning": "one", "level": "N5"},
+  {"kanji": "国", "onyomi": ["koku"], "kunyomi": ["kuni"], "meaning": "country", "level": "N5"},
+  {"kanji": "人", "onyomi": ["jin", "nin"], "kunyomi": ["hito"], "meaning": "person", "level": "N5"},
+  {"kanji": "年", "onyomi": ["nen"], "kunyomi": ["toshi"], "meaning": "year", "level": "N5"},
+  {"kanji": "大", "onyomi": ["dai", "tai"], "kunyomi": ["oo"], "meaning": "large, big", "level": "N5"},
+  {"kanji": "十", "onyomi": ["juu"], "kunyomi": ["too", "to"], "meaning": "ten", "level": "N5"},
+  {"kanji": "二", "onyomi": ["ni", "ji"], "kunyomi": ["futa"], "meaning": "two", "level": "N5"},
+  {"kanji": "本", "onyomi": ["hon"], "kunyomi": ["moto"], "meaning": "book, present, true, counter for long cylindrical things", "level": "N5"},
+  {"kanji": "中", "onyomi": ["chuu"], "kunyomi": ["naka", "uchi", "ataru"], "meaning": "in, inside, middle, mean, center", "level": "N5"}
+]
